@@ -152,10 +152,20 @@
       "sha256": "9c53d028582a52e7d9fcc7b8faa62f243567e269ac39a0756778ded3059cdb7d",
       "source": "docs/03-github-actions.md"
     },
+    "docs/04-build-log.md": {
+      "license": "MIT",
+      "sha256": "7d0567953c957e1a33eb5505ee02d8044b908f7b59e4566f50c092234612117a",
+      "source": "docs/04-build-log.md"
+    },
     "docs/05-ipad-compatibility.md": {
       "license": "MIT",
-      "sha256": "82fc50d64dc33ffa0ca206481ce61c2fed73a3a4480e160dadac425bbe228e1e",
+      "sha256": "f4d6929fcab082e1d3432be1d6fffb081ba0e1867784a5cb391f5c6b0aaaf55e",
       "source": "docs/05-ipad-compatibility.md"
+    },
+    "docs/06-artifact-validation.md": {
+      "license": "MIT",
+      "sha256": "8b7b2073482b85eaee2862c27a9c9f3fcb1058cf48a487812e17d39447a8b50b",
+      "source": "docs/06-artifact-validation.md"
     },
     "docs/07-install-guide.md": {
       "license": "MIT",
