@@ -30,6 +30,18 @@ args=(-project "$project" -scheme superdream -configuration Release -sdk iphoneo
 compile() {
   local name="$1"
   shift
+  if [[ $name == iPad ]]; then
+    # Xcode requires all four iPad orientations for a windowable app.
+    python3 - <<'PY'
+import plistlib
+from pathlib import Path
+path = Path("ios/Generated/Display.plist")
+info = plistlib.loads(path.read_bytes())
+key = "UISupportedInterfaceOrientations"
+info.setdefault(key + "~ipad", list(info[key]) + ["UIInterfaceOrientationPortraitUpsideDown"])
+path.write_bytes(plistlib.dumps(info))
+PY
+  fi
   xcodebuild "${args[@]}" "$@" -showBuildSettings -json > logs/settings.json
   xcodebuild "${args[@]}" "$@" build
   python3 scripts/package_device.py "$name"

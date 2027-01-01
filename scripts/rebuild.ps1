@@ -12,8 +12,8 @@ $oldPath = $env:PATH
 $oldToken = $env:GH_TOKEN
 $oldInteractive = $env:GCM_INTERACTIVE
 function Invoke-Checked {
-    param([string]$Program, [Parameter(ValueFromRemainingArguments)] [string[]]$Parameters)
-    & $Program @Parameters
+    param([string]$Program)
+    & $Program @args
     if ($LASTEXITCODE -ne 0) { throw "$Program failed ($LASTEXITCODE)" }
 }
 Push-Location "$PSScriptRoot/.."

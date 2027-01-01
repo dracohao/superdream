@@ -5519,17 +5519,17 @@
     },
     "scripts/device.sh": {
       "license": "MIT",
-      "sha256": "c8ecc3089b170e86d3db284fe21c1750a01831f9292c7cd81be3a624facbaa04",
+      "sha256": "d048e2c178833deb03a6b6384efffc8872f32acd3c49540bfbe70436f0d0c3fc",
       "source": "scripts/device.sh"
     },
     "scripts/package_device.py": {
       "license": "MIT",
-      "sha256": "85cf05cd6da3be6555a78ce1e43de98a60558b3a366942b502fbf6fb52ac7d22",
+      "sha256": "3aa98c0c7f8d569f92ef581c1ae9d85efcf1da987ac4c4cb8b5f9359c24d084c",
       "source": "scripts/package_device.py"
     },
     "scripts/rebuild.ps1": {
       "license": "MIT",
-      "sha256": "ee418c135143e0c7b1750981d3f74407634d27096b051cec7a102015acb9de44",
+      "sha256": "22fb6f0b4f3a13437a7a809ac0d3bdd9102f398ef053ab0d8e3bcc6ee0530cd8",
       "source": "scripts/rebuild.ps1"
     },
     "scripts/verify_device.py": {

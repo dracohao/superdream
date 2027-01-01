@@ -8,7 +8,6 @@ import shutil
 import subprocess as sp
 import sys
 import tempfile
-import zipfile
 from datetime import datetime, timezone
 
 def run(*args):
@@ -35,6 +34,10 @@ with tempfile.TemporaryDirectory() as tmp:
     exe = app / p["CFBundleExecutable"]
     assert p["CFBundleIdentifier"] == "ai.dreamslate.superdream"
     assert p["UIDeviceFamily"] == family and p["MinimumOSVersion"] == "18.0", p
+    if name == "iPad":
+        assert set(p["UISupportedInterfaceOrientations~ipad"]) == {
+            "UIInterfaceOrientation" + direction
+            for direction in ("Portrait", "PortraitUpsideDown", "LandscapeLeft", "LandscapeRight")}
     assert p["CFBundleSupportedPlatforms"] == ["iPhoneOS"]
     assert not (app / "_CodeSignature").exists() and not (app / "embedded.mobileprovision").exists()
     assert (app / "default.metallib").stat().st_size and (app / "Assets.car").stat().st_size
