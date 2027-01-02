@@ -4,6 +4,16 @@ The [setup guide](README.md) covers iPhone and simulator builds. Keep the
 [dependency notices](DEPENDENCY_NOTICES.md) and the license texts in
 `notices/` with this guide.
 
+## Rebuild from a release attachment
+
+Use the versioned `-source.zip` attachment for the IPA. Check its digest in
+`SHA256SUMS`, unzip it and keep the hidden `.local` directory. It includes
+both pinned source archives. Run `python3 -B tools/check_source.py`, then
+follow the [offline extraction steps](ios/Console/DISTRIBUTION.md#prepare-the-core-and-generate-the-project-manually)
+before running `./setup phone`. The Draco helper verifies the cached archive.
+To change the audio library, follow **Modify and relink** below. The IPA
+packager sets the update channel to `ipa` and adds notices to the bundle.
+
 ## Verify the emulator source
 
 The build downloads the [mGBA 0.10.5 source archive](https://codeload.github.com/mgba-emu/mgba/tar.gz/refs/tags/0.10.5)

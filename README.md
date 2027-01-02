@@ -12,7 +12,18 @@ superdream is an iOS emulator that gives classic games modern graphics, starting
 
 ## Install on your iPhone
 
-For now you’ll need iOS 18 or later and an Apple silicon Mac with Xcode 27.2, the Metal toolchain, Python 3.9+, CMake and XcodeGen.
+[**Download the latest IPA and follow the illustrated guide →**](https://superdream.app/install)
+
+Use a Windows PC or Mac, a USB data cable, a free Apple Account and an iPhone running iOS 18 or later. No jailbreak required. With a free account, refresh the app every seven days.
+
+- [Windows instructions](https://superdream.app/install#windows) · [Mac instructions](https://superdream.app/install#mac)
+- [Release notes and checksums](https://github.com/achimala/superdream/releases)
+
+When updating, export your saves first. Keep the app installed and use the same signing account and bundle identifier.
+
+### Mac with Xcode
+
+You’ll need an Apple silicon Mac with Xcode 27.2, the Metal toolchain, Python 3.9+, CMake and XcodeGen.
 
 1. Download the source from [GitHub](https://github.com/achimala/superdream) using **Code → Download ZIP** and unzip it. Open Terminal in the folder containing `setup` and run
 
@@ -27,7 +38,7 @@ For now you’ll need iOS 18 or later and an Apple silicon Mac with Xcode 27.2, 
 ## Play Emerald
 
 1. In Files on your iPhone, make sure your legally obtained [English Emerald ROM](ios/Tools/EMERALD-MODELS.md#supported-rom) is unzipped.
-2. Tap **Import from Files** or **+** and choose the `.gba` file. Your ROM and saves stay on your device.
+2. Tap **Choose game**, **Import from Files** or **+** and choose the `.gba` file. Your ROM and saves stay on your device.
 3. Leave the screen open. On unmetered Wi-Fi, superdream automatically downloads the matching graphics pack from GitHub when available. Tap **Play Enhanced** once it finishes.
 
 **Play Classic** starts with the original graphics and stops the download. To try again, press and hold the cartridge and choose **Enhancements → Check GitHub**. [More ways to install and manage packs](ios/Console/DISTRIBUTION.md#graphics-packs).
@@ -43,6 +54,10 @@ To replace one Pokémon or many, press and hold the cartridge and choose **Enhan
 Open **Enhancements → Compare models** to see the public and personal versions side by side. Some imported models keep a fixed pose.
 
 Make your own models or choose ones you have permission to use. Third-party models are for personal play at your own risk.
+
+## Build scenery or port the renderer
+
+The [Emerald world exporter](tools/emerald-world/README.md) builds maps, textures, props and lighting. Try the [two-draw mesh sample](tools/emerald-world/FORMAT.md) without a ROM to check a renderer port.
 
 ## Other games and platforms
 

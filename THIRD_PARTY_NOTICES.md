@@ -21,6 +21,6 @@ Run `python3 -B ios/Tools/draco.py iphoneos` for the device archive or substitut
 
 ## Tools outside the app
 
-Xcode, its Metal toolchain, XcodeGen, CMake, Python and a shell are build prerequisites. The private authoring and test tools also use Node.js, Three.js 0.180.0 (MIT), Playwright and Playwright Core 1.66.0 (Apache-2.0), NumPy, SciPy, Pillow, skia-python, Blender including its Python modules, FFmpeg, websockets, Ruff and Swift formatting tools. These programs and their packages are not redistributed in the source kits. Preserve their own notices if bundling them separately. The dependency versions for the JavaScript workspace are pinned in its lockfile.
+Xcode, its Metal toolchain, XcodeGen, CMake, Python and a shell are build prerequisites. The [Emerald world exporter](tools/emerald-world/README.md) and other authoring and test tools also use Node.js, Three.js 0.180.0 (MIT), Playwright and Playwright Core 1.66.0 (Apache-2.0), NumPy, SciPy, Pillow, skia-python, Blender including its Python modules, FFmpeg, websockets, Ruff and Swift formatting tools. These programs and their packages are not redistributed in the source kits. Preserve their own notices if bundling them separately. The dependency versions for the JavaScript workspace are pinned in its lockfile.
 
 An input's availability, a checksum match or a tool's license does not settle rights to creative output. No third-party game files, personal libraries, Apple SDK or developer signing material are part of the source distribution.

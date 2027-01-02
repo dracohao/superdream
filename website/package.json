@@ -1,0 +1,13 @@
+{
+  "name": "superdream-site",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "wrangler": "4.177.0"
+  }
+}

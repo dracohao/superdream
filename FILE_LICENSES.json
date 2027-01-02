@@ -22,10 +22,20 @@
       "sha256": "cea120fd353fcc4be1e3579e85cf33748154dcbbdcbea6cc9b2897da5bd6186d",
       "source": ".github/workflows/build-ipa.yml"
     },
+    ".github/workflows/release.yml": {
+      "license": "MIT",
+      "sha256": "0f445419fe45c9728bee35c6ae06dd6d8ab709ff2b702c4321c88e3e0d9d932f",
+      "source": ".github/workflows/release.yml"
+    },
     ".github/workflows/source.yml": {
       "license": "MIT",
-      "sha256": "0ca5b96bf2e6d2b2ab5bd053ba0cd8a67e542b69949aa549acfd63e03fbdb064",
+      "sha256": "8b75dba6afd0bfb6fd0e0a6fde4656d650251443667f0dd9b76b3d18525decfa",
       "source": "tools/licensing/source.yml"
+    },
+    ".github/workflows/website.yml": {
+      "license": "MIT",
+      "sha256": "ce6f5dbb9cf84f6f20bbdd53ecda70e5dbe391ffaa5890c21a0ca94a901fbf8c",
+      "source": ".github/workflows/website.yml"
     },
     ".gitignore": {
       "license": "MIT",
@@ -44,7 +54,7 @@
     },
     "DEPENDENCY_REBUILD.md": {
       "license": "MIT",
-      "sha256": "75c5638beaec46bb99f93e225510d3cafcd456fe12bafedb1e69a1c72fd36397",
+      "sha256": "66fa76970f86a6fca03c8846c5097bcd025d904ccc2eb8b70d76707e815ff023",
       "source": "tools/licensing/REBUILD.md"
     },
     "LICENSE": {
@@ -74,8 +84,13 @@
     },
     "README.md": {
       "license": "MIT",
-      "sha256": "342d2fe9db485012560c89dbec3e943908c936fc273cc3b69c3ecbd0fac4ad6d",
+      "sha256": "2557236481db0c529bf3d04e05b0bffd937634b19629668a6b073acb9a15ef7a",
       "source": "README.md"
+    },
+    "RELEASE.md": {
+      "license": "MIT",
+      "sha256": "f6de510f6427a2040b2459fc0465e4dcb5df36936734c129cdb18dd1ad82c24b",
+      "source": "RELEASE.md"
     },
     "REVISION": {
       "license": "MIT",
@@ -84,7 +99,7 @@
     },
     "THIRD_PARTY_NOTICES.md": {
       "license": "MIT",
-      "sha256": "d63e5e8bdcafba9b6c91839c9bb521dec31751a3d30a70525f8054b0cf918989",
+      "sha256": "1cfcf7fd1664a9f7ee4fe7abf7de4d6f6bfbe0b029283ad739feec7d5b897249",
       "source": "THIRD_PARTY_NOTICES.md"
     },
     "TRADEMARKS.md": {
@@ -179,12 +194,12 @@
     },
     "ios/Console/AppSettings.swift": {
       "license": "MIT",
-      "sha256": "1afaa59d625119d03a9d518bb64dc96e53e5a957c3547f8abdba7655f6d09950",
+      "sha256": "e1cc3b61a706dfb40b657ecb356f05596022d5a3cdd2af7c8233a8b51a4746a2",
       "source": "ios/Console/AppSettings.swift"
     },
     "ios/Console/AppUpdates.swift": {
       "license": "MIT",
-      "sha256": "f18d44c2b4a348d3dba97c3df8e20fa4df1a1d5f8a322ec00a69610448081782",
+      "sha256": "932298f0130e6009cf08e59cf08c007aa2793d4405e722c796f3210c26e5e0e9",
       "source": "ios/Console/AppUpdates.swift"
     },
     "ios/Console/ArtworkGallery.swift": {
@@ -199,7 +214,7 @@
     },
     "ios/Console/ConsoleController.swift": {
       "license": "MIT",
-      "sha256": "77b482586e4365d3a5f4f4c948cdccdd5a9032b73175d7a1ad027512fa089d14",
+      "sha256": "4f836509f1627076b954a067be195f514ab716e3091f1b1ca504e18030664cb7",
       "source": "ios/Console/ConsoleController.swift"
     },
     "ios/Console/ContentStore.swift": {
@@ -224,7 +239,7 @@
     },
     "ios/Console/Enhancements.swift": {
       "license": "MIT",
-      "sha256": "d3b737f565d550b2f796e6126f96a4ce2686e316421937130a3b8a58e9e89566",
+      "sha256": "28918abadc54d8a63f58da58376391bb09011d168a83b7b46d079d1358571720",
       "source": "ios/Console/Enhancements.swift"
     },
     "ios/Console/Hardware.sha256": {
@@ -1109,7 +1124,7 @@
     },
     "ios/Console/PackDownload.swift": {
       "license": "MIT",
-      "sha256": "b884b06120899584b6431447320af5d0d9292a55a34dc38931600b87b5bf23ad",
+      "sha256": "7ad53f1299b367e9d82dec9dcc84431cef3f608edc86ecb6af66f2482bb6c48e",
       "source": "ios/Console/PackDownload.swift"
     },
     "ios/Console/Package.swift": {
@@ -1134,7 +1149,7 @@
     },
     "ios/Console/build.py": {
       "license": "MIT",
-      "sha256": "13cd3d319df38c424d3d264a49f8816b00a95b57fbaae0692f32aa701036ef98",
+      "sha256": "b76684df58b4b51d66481f027befcb06d1bc0c20dd55ae34b8eaa77b549569b0",
       "source": "ios/Console/build.py"
     },
     "ios/Import/GLB/DracoBridge.cpp": {
@@ -1334,7 +1349,7 @@
     },
     "ios/Packages/Emerald/Sources/App.swift": {
       "license": "PolyForm-Noncommercial-1.0.0",
-      "sha256": "f1c7d61c600ca92d84b3086da3a3e0e3eb3b5b3e284127816f6a7c25fa508210",
+      "sha256": "cec0e208501ce391206ed4622a458a6003b10f83edc1b9dcef733e11ed351507",
       "source": "ios/Packages/Emerald/Sources/App.swift"
     },
     "ios/Packages/Emerald/Sources/Apprentice.h": {
@@ -1439,7 +1454,7 @@
     },
     "ios/Packages/Emerald/Sources/Bag.c": {
       "license": "PolyForm-Noncommercial-1.0.0",
-      "sha256": "13167098b0e20a68af41e075f02c436e3b349275a1c5a5abfee7ecef8c9f0932",
+      "sha256": "70044b74c9ce2a8e938b02b792c964c7ccb0be1f9668f9456485849008564e5f",
       "source": "ios/Packages/Emerald/Sources/Bag.c"
     },
     "ios/Packages/Emerald/Sources/Bag.h": {
@@ -1524,7 +1539,7 @@
     },
     "ios/Packages/Emerald/Sources/BattleReader.h": {
       "license": "PolyForm-Noncommercial-1.0.0",
-      "sha256": "45073024df613a912047b5bd91e7a2b193e9b11051f19c708ddfd681b943a218",
+      "sha256": "8b2898b0eacd2866aef76d23640bd207dfe81edeb7341293e1c66e66c24f36b0",
       "source": "ios/Packages/Emerald/Sources/BattleReader.h"
     },
     "ios/Packages/Emerald/Sources/BattleStage.c": {
@@ -2524,7 +2539,7 @@
     },
     "ios/Packages/Emerald/Sources/Game.h": {
       "license": "PolyForm-Noncommercial-1.0.0",
-      "sha256": "d3441f5a6868efb51816c4cc1a6119f46c281769fef837be2d12edadec3614db",
+      "sha256": "9cad2b1f06772bb86951e30007760368fe94a86a36b06e40991164f33ea7305f",
       "source": "ios/Packages/Emerald/Sources/Game.h"
     },
     "ios/Packages/Emerald/Sources/GameCorner.c": {
@@ -2614,12 +2629,12 @@
     },
     "ios/Packages/Emerald/Sources/Grove.swift": {
       "license": "PolyForm-Noncommercial-1.0.0",
-      "sha256": "4822779263ca88b8019c4882030264c61c2527227b33cc355240e10cf5187f94",
+      "sha256": "2e18de322cb82759381562edf6ba1e02ddc47cac419220b18fe3f9cf1bb53571",
       "source": "ios/Packages/Emerald/Sources/Grove.swift"
     },
     "ios/Packages/Emerald/Sources/GroveLook.h": {
       "license": "PolyForm-Noncommercial-1.0.0",
-      "sha256": "fd9b6596c188a497f96e4f5490453ed712cca3032172deae92bbe86d0fd6fa61",
+      "sha256": "17a71ab0203f2cffc62b443011b94dd6336bd73d8aa87397f2f18c16a5bd4e8d",
       "source": "ios/Packages/Emerald/Sources/GroveLook.h"
     },
     "ios/Packages/Emerald/Sources/GroveTransform.metal": {
@@ -4164,7 +4179,7 @@
     },
     "ios/Packages/Emerald/Sources/Party.c": {
       "license": "PolyForm-Noncommercial-1.0.0",
-      "sha256": "c95a7a3cb87eebf9d5ef03671ed7e89d463fb405fad59f75b1938b1951757835",
+      "sha256": "fcf73b0dec3694007ce6d0ba45e99ed4607e2e095077c5adee2f06f9c5959a1a",
       "source": "ios/Packages/Emerald/Sources/Party.c"
     },
     "ios/Packages/Emerald/Sources/PartyHUD.swift": {
@@ -4369,7 +4384,7 @@
     },
     "ios/Packages/Emerald/Sources/Region.c": {
       "license": "PolyForm-Noncommercial-1.0.0",
-      "sha256": "9d3bc1f9e42c4a475c99886bd7d3334fc3e4a913fb7f0323e7a084dbfc50eb9d",
+      "sha256": "0c1fbcae06ceebd7b08d814da83958ca74d549c81ad7756ededbd6df871bf314",
       "source": "ios/Packages/Emerald/Sources/Region.c"
     },
     "ios/Packages/Emerald/Sources/Region.swift": {
@@ -4389,7 +4404,7 @@
     },
     "ios/Packages/Emerald/Sources/Renderer.swift": {
       "license": "PolyForm-Noncommercial-1.0.0",
-      "sha256": "da127696b793accffe6eb7e976c58daaa7eb9682426c9a8698e26e8dd168a3e7",
+      "sha256": "e055b60e9fe3f6bcfa25de6dd1bae1d4eb4d10457275bc77d7fbe2b15f388c99",
       "source": "ios/Packages/Emerald/Sources/Renderer.swift"
     },
     "ios/Packages/Emerald/Sources/RescueRig.swift": {
@@ -4524,7 +4539,7 @@
     },
     "ios/Packages/Emerald/Sources/Session.swift": {
       "license": "PolyForm-Noncommercial-1.0.0",
-      "sha256": "5552d1ece87952e91d9b366b801bacc0ab664fe0db151f4a6c76cd82bf007e6d",
+      "sha256": "aeca04a484a66c492b3d4ddb7913040b92d1e9985ec30a05d0964b1d2a6d082b",
       "source": "ios/Packages/Emerald/Sources/Session.swift"
     },
     "ios/Packages/Emerald/Sources/SeviperRig.swift": {
@@ -4704,7 +4719,7 @@
     },
     "ios/Packages/Emerald/Sources/Storage.c": {
       "license": "PolyForm-Noncommercial-1.0.0",
-      "sha256": "e45051702efc4e16a1359a59c4aa2fb26caa479e5be6424ce2f7a808f54e46d2",
+      "sha256": "08a9670920242a99d692fca1d34ad0574e8eda394adca843a88c1116d9199cc0",
       "source": "ios/Packages/Emerald/Sources/Storage.c"
     },
     "ios/Packages/Emerald/Sources/Storage.h": {
@@ -4874,7 +4889,7 @@
     },
     "ios/Packages/Emerald/Sources/TouchControls.swift": {
       "license": "PolyForm-Noncommercial-1.0.0",
-      "sha256": "4e55bb84a0363a293973357b49959f610050c56d3b15e78834bd5a9e8418fc30",
+      "sha256": "65549d0ccbe364bfa30916167f7017d93785dd7810233963b0bdfbe12d8aa966",
       "source": "ios/Packages/Emerald/Sources/TouchControls.swift"
     },
     "ios/Packages/Emerald/Sources/TouchInk.swift": {
@@ -4884,12 +4899,12 @@
     },
     "ios/Packages/Emerald/Sources/TouchLayout.swift": {
       "license": "PolyForm-Noncommercial-1.0.0",
-      "sha256": "aaca8098dd1a2b0f0b4d277bc1f4a1d4c04b5d23371a1851dc2acaa5d27676e0",
+      "sha256": "b90197af5e81549c62da316e32afbf15c85b19c3d44c20a6ee43553fdbb0d64a",
       "source": "ios/Packages/Emerald/Sources/TouchLayout.swift"
     },
     "ios/Packages/Emerald/Sources/TouchPilot.swift": {
       "license": "PolyForm-Noncommercial-1.0.0",
-      "sha256": "0ab32845be4c12ce323d39734ddb6f8cd20b56c79eb6bb9c4a05c3b94b14d8a2",
+      "sha256": "077d943e9eb53a917721291c99264c87ef8d9a309be10c731be6f020f15aec9b",
       "source": "ios/Packages/Emerald/Sources/TouchPilot.swift"
     },
     "ios/Packages/Emerald/Sources/TouchReader.c": {
@@ -4934,7 +4949,7 @@
     },
     "ios/Packages/Emerald/Sources/TrainerCardHUD.swift": {
       "license": "PolyForm-Noncommercial-1.0.0",
-      "sha256": "01a0e367a047700bf59b67ff9675503b948ce6aaf9c5fa84eac0545f3439623e",
+      "sha256": "9a4ed4f85d6024cd86fc4eb981cc209f2188b7952852312dd97a1a30a231f626",
       "source": "ios/Packages/Emerald/Sources/TrainerCardHUD.swift"
     },
     "ios/Packages/Emerald/Sources/TrainerHill.c": {
@@ -5222,6 +5237,16 @@
       "sha256": "b87e3740aa48f775bf00e3e821772b08b59e45ab639d115ab385c4a8dc14c5db",
       "source": "ios/Packages/Emerald/Terrain.swift"
     },
+    "ios/Packages/Emerald/Tests/BattleMenus.c": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "2630576af5c4357e16a6dda0b256b8d164725abf8324f0b6e98948cf27624bd9",
+      "source": "ios/Packages/Emerald/Tests/BattleMenus.c"
+    },
+    "ios/Packages/Emerald/Tests/ItemStorage.c": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "58dc79e38b17ed5e44129b5c3b07ee28cf57828bb933ce5ecd4c98b86f8c1ba1",
+      "source": "ios/Packages/Emerald/Tests/ItemStorage.c"
+    },
     "ios/Packages/Emerald/package.json": {
       "license": "PolyForm-Noncommercial-1.0.0",
       "sha256": "78f225f2db07595624c0a6281172e66b671a848cbae85a1a9b5a3682156a62c7",
@@ -5334,7 +5359,7 @@
     },
     "ios/Platform/Engine/Session.swift": {
       "license": "MIT",
-      "sha256": "a6c5af94823afa41ebf98a35c2c25f7707cc43a0416a92ca11090a7499891c9c",
+      "sha256": "e8619cfa312f82c5e3b887217b078f4a98b4fe6d87cb1a508f6b00d25de61d43",
       "source": "ios/Platform/Engine/Session.swift"
     },
     "ios/Platform/Engine/World.swift": {
@@ -5432,10 +5457,45 @@
       "sha256": "792e283c334c339e95a72b16bf437afce388e14f9a63df96e3166900a7c9ebcd",
       "source": "ios/Tests/ContentStoreProbe.swift"
     },
+    "ios/Tests/PackDownloadProbe.swift": {
+      "license": "MIT",
+      "sha256": "4398d517ed6e9d998b5af2c58ac63c4d4a2e0d4421daa3c0ad05c7d5fbd7fe78",
+      "source": "ios/Tests/PackDownloadProbe.swift"
+    },
+    "ios/Tests/ReleaseProbe.swift": {
+      "license": "MIT",
+      "sha256": "43ea71593b31712be929a0a201974326b89bc2e39f7818df75e2327ed4428ebb",
+      "source": "ios/Tests/ReleaseProbe.swift"
+    },
+    "ios/Tests/SessionProbe.swift": {
+      "license": "MIT",
+      "sha256": "281e3b1e3eedd1eba06a38187e3e8ef8fecfe069ecdeb7c0e5c973858cc3ddb8",
+      "source": "ios/Tests/SessionProbe.swift"
+    },
     "ios/Tests/test_content_store.py": {
       "license": "MIT",
       "sha256": "fa0ac37c58d987e332d40135e32d786dd288468f7f6eb052286508dd1ab0e4e9",
       "source": "ios/Tests/test_content_store.py"
+    },
+    "ios/Tests/test_emerald.py": {
+      "license": "MIT",
+      "sha256": "3d063b9f0e90e7e10027693db3533a79f0561f1e5c4f21d2cfdce4c4d71fddac",
+      "source": "ios/Tests/test_emerald.py"
+    },
+    "ios/Tests/test_pack_download.py": {
+      "license": "MIT",
+      "sha256": "f5f7a6543004c6ddcc2d11176c4a5772e0459e8a9767cc46eb8b83459e436d1f",
+      "source": "ios/Tests/test_pack_download.py"
+    },
+    "ios/Tests/test_release.py": {
+      "license": "MIT",
+      "sha256": "cdc6372ec71b1cdf7e04796b0d1208806e786014f029c72f072f64c180091029",
+      "source": "ios/Tests/test_release.py"
+    },
+    "ios/Tests/test_session.py": {
+      "license": "MIT",
+      "sha256": "a29a9fd4a290e2f280227fd478fa738508bca1dd91e06c7123f801bf08ef4be5",
+      "source": "ios/Tests/test_session.py"
     },
     "ios/Tools/EMERALD-MODELS.md": {
       "license": "PolyForm-Noncommercial-1.0.0",
@@ -5556,6 +5616,1931 @@
       "license": "MIT",
       "sha256": "47743229adf0eb8939f0b048d16d406d26aee9a7ffb30cab8c64f849aa6ecf01",
       "source": "tools/licensing/check_source.py"
+    },
+    "tools/emerald-world/.gitignore": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "4d56952b0fb13bf8f9b6c13a6d4c34a075bac3af447636a1df4335d7576e2f97",
+      "source": "tools/emerald-world/.gitignore"
+    },
+    "tools/emerald-world/FORMAT.md": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "dd0c1bd9e8a94520b2b4ddcd1e0fe04ecf337badd53491843485f7674228c525",
+      "source": "tools/emerald-world/FORMAT.md"
+    },
+    "tools/emerald-world/README.md": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "24bb59db53a966518cf3320fdd1d6fc41ec7394db1c5d13344643f06e8e99ffb",
+      "source": "tools/emerald-world/README.md"
+    },
+    "tools/emerald-world/assembly/ambience/lighting.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "4ca4ddbe94742c0165f971c8ebecf08390655b027be7599aa34f38b2ba772415",
+      "source": "tools/emerald-world/assembly/ambience/lighting.mjs"
+    },
+    "tools/emerald-world/assembly/boulders/objects.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "15ea6236d8d8a51a899de84e992e2805fce62654de21c8de0cb46c8adeb1ef60",
+      "source": "tools/emerald-world/assembly/boulders/objects.mjs"
+    },
+    "tools/emerald-world/assembly/brush/brush.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "6e86ca55177d5c8f1b09282533abfe304b7f97f5ae79d3ae21fd9e9349273161",
+      "source": "tools/emerald-world/assembly/brush/brush.mjs"
+    },
+    "tools/emerald-world/assembly/compose/Decode.swift": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "bf7faf10467e657eee10eb8a1720c2a3c5f925ebf1fce2d0819fa90894f92f97",
+      "source": "tools/emerald-world/assembly/compose/Decode.swift"
+    },
+    "tools/emerald-world/assembly/compose/Support.swift": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "1f63b26db24cd68a94ab0246af2b4781367896b166e1c673f20dd0e03f18feb9",
+      "source": "tools/emerald-world/assembly/compose/Support.swift"
+    },
+    "tools/emerald-world/assembly/compose/compose.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "ce271ced988348ba3007e40beaedc266b617288c329d6ba8e6f9855a2a4e2eb8",
+      "source": "tools/emerald-world/assembly/compose/compose.mjs"
+    },
+    "tools/emerald-world/assembly/depth/depth.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "a258b064e7b8a327c7ffc5583e799c8aa7029df9810ed921cb0d5a2ceb29ebb8",
+      "source": "tools/emerald-world/assembly/depth/depth.mjs"
+    },
+    "tools/emerald-world/assembly/families/battlearena/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "36d99e4de38bdb672296e0a648d12d6d79f460e41caaaa95f781645822407559",
+      "source": "tools/emerald-world/assembly/families/battlearena/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/battledome/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "15213f47c6a74da2dc3d0ea02776e4a0dc2683625ff70936609c5a5cc0374609",
+      "source": "tools/emerald-world/assembly/families/battledome/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/battlefactory/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "bc8e0cb7a40b670aa30c55411b0cd39f0c05a15fcdf533283a7f490a32789905",
+      "source": "tools/emerald-world/assembly/families/battlefactory/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/battlefrontier/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "9ba69ad16dab6aa9331f6690fae54185d43443d020ad89e66f16422de69d48c9",
+      "source": "tools/emerald-world/assembly/families/battlefrontier/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/battlefrontierrankinghall/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "76a5479c1c707be4e0e307f6d0c45ef8897fb68614e00d4da84a2a09cf0f0819",
+      "source": "tools/emerald-world/assembly/families/battlefrontierrankinghall/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/battlepalace/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "ec8a908e19fe82af10e457e6fa2eafd96e48b9f6b63df03ff9ef3e62ef263ff8",
+      "source": "tools/emerald-world/assembly/families/battlepalace/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/battlepike/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "cef4aa2645a9f823632e7d78666d698ff18da4520bd6952e60dbb82a72cb64e0",
+      "source": "tools/emerald-world/assembly/families/battlepike/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/battlepyramid/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "508aa18d7063e10bd0d908e4b64c69fa8dd9ec648edddea01aa8d42c072bcf2f",
+      "source": "tools/emerald-world/assembly/families/battlepyramid/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/battletent/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "0379f9688e6937561eb8452220b6901f47095bccb2625b3bc76ae185246f367b",
+      "source": "tools/emerald-world/assembly/families/battletent/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/bikeshop/foundry.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "4667e6a3121c42696f84182916397757dc4d5f03a7d0e9aa11949126885d0510",
+      "source": "tools/emerald-world/assembly/families/bikeshop/foundry.mjs"
+    },
+    "tools/emerald-world/assembly/families/bikeshop/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "8082a98417d23518ce4bb9619b63ba800c20110aa6c08a05cc592c6e7b166463",
+      "source": "tools/emerald-world/assembly/families/bikeshop/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/bikeshop/station.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "3bad233aac64ad7338b2de761e15aad1f43a68c518db979a11b36b0cd599d866",
+      "source": "tools/emerald-world/assembly/families/bikeshop/station.mjs"
+    },
+    "tools/emerald-world/assembly/families/brendansmayshouse/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "1c53668e36c95fc78ebdb4f1a6a5fa29c70506b49fcfb4e2049b6eea8c8217e4",
+      "source": "tools/emerald-world/assembly/families/brendansmayshouse/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/cableclub/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "764b69ddb911f4a76e08bfa40cfb84c21f24df87ee41e3f853364766667bd00b",
+      "source": "tools/emerald-world/assembly/families/cableclub/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/cave/formation.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "8bab27b8d1878328db6ec3fcc63d8ebc0d233d1c51260ffb936d9042624abeae",
+      "source": "tools/emerald-world/assembly/families/cave/formation.mjs"
+    },
+    "tools/emerald-world/assembly/families/cave/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "db8a35a69a1b91dff1b67b7f932453c6fe9301da010c130d85b0f8a880cf4e32",
+      "source": "tools/emerald-world/assembly/families/cave/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/contest/joinery.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "b830a31e87268e1b1d590762ccda86bf3aa65dababcdd3d299bc03818ad06cae",
+      "source": "tools/emerald-world/assembly/families/contest/joinery.mjs"
+    },
+    "tools/emerald-world/assembly/families/contest/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "71d158ca751976fd389ecf98aade16cc70dd82757eb8a29bf651ee4bf5bbdc41",
+      "source": "tools/emerald-world/assembly/families/contest/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/dewford/islandCoast.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "d351aaec0736684ec4c8f02a469d16be3d4f74e69c6d312d684a1806b16b8b0b",
+      "source": "tools/emerald-world/assembly/families/dewford/islandCoast.mjs"
+    },
+    "tools/emerald-world/assembly/families/dewford/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "adf07ffbba524ec2e762eafeebbb231d96471aa1812fa9761dcca59c2b78d936",
+      "source": "tools/emerald-world/assembly/families/dewford/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/dewfordgym/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "a43de485865abd006973f581d468b715dfebca9cc9a5b1a9b7ab848cfff11170",
+      "source": "tools/emerald-world/assembly/families/dewfordgym/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/elitefour/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "0039c50ca7916e2aa3e5bb20b87ac43918c5d312f7740facf58e709d1181fbfc",
+      "source": "tools/emerald-world/assembly/families/elitefour/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/evergrande/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "92fe50e08a9772074fbf1a1db535c077b5437c7d5e8b74ab251e05565c3ba22d",
+      "source": "tools/emerald-world/assembly/families/evergrande/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/facility/joinery.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "53c951981795d0cc01643ad8ca5637d38e968b122cad6ad3d19526749745adfa",
+      "source": "tools/emerald-world/assembly/families/facility/joinery.mjs"
+    },
+    "tools/emerald-world/assembly/families/facility/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "1f8b94c696c37232fceb681c557e4dfede1f6b827c2304755026310f29488d3a",
+      "source": "tools/emerald-world/assembly/families/facility/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/fallarbor/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "792187843036e3de61b8633e5ffa263a9b3785eede83515b0f43195a263ee35f",
+      "source": "tools/emerald-world/assembly/families/fallarbor/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/fallarbor/tunnel.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "6912926eceaa823c042fd4ffcd629cfdfcfe7abe200840ac6ea807dd35a6879d",
+      "source": "tools/emerald-world/assembly/families/fallarbor/tunnel.mjs"
+    },
+    "tools/emerald-world/assembly/families/fortree/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "7c27b01e95901b8c5aa4b2ba27bb9749484a66f9167d7ab118050a15d4685c0f",
+      "source": "tools/emerald-world/assembly/families/fortree/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/fortreegym/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "6c261831e9b00b593144ba94b8c21493965b49e6e1bdc2b76d5607fd22259f8f",
+      "source": "tools/emerald-world/assembly/families/fortreegym/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/frontierpark/craft.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "e63c6242938fdeff1278da55ad4b35370a2de1b5c095ec5c6806c32abf75d5ba",
+      "source": "tools/emerald-world/assembly/families/frontierpark/craft.mjs"
+    },
+    "tools/emerald-world/assembly/families/frontierpark/facilities.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "f0f0002de2f48cda4e508e3aa301343e08de0a8a24fb6f687e2d9e9fe6a1ab7c",
+      "source": "tools/emerald-world/assembly/families/frontierpark/facilities.mjs"
+    },
+    "tools/emerald-world/assembly/families/frontierpark/garden.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "0d659f151e5ee2762c014b1131fdb9f0283500d5f2a0279b62579bfca58a442c",
+      "source": "tools/emerald-world/assembly/families/frontierpark/garden.mjs"
+    },
+    "tools/emerald-world/assembly/families/frontierpark/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "74a1779512e40dde36b82ee341b7bb4a5de2b12cc4133ce41086e431a48ca9f3",
+      "source": "tools/emerald-world/assembly/families/frontierpark/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/genericbuilding/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "127620250c3769b57a9e19d41d44964a52c9819e34f0b00aeee44ef22cf01228",
+      "source": "tools/emerald-world/assembly/families/genericbuilding/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/insideoftruck/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "add6f09ec8eec802429e2e12e5d282ca004b70edac332c840f87dba668d2422f",
+      "source": "tools/emerald-world/assembly/families/insideoftruck/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/insideship/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "f47f2617b5e14b2012803784901c50526043f71a26b0ccab9304410808cd75c2",
+      "source": "tools/emerald-world/assembly/families/insideship/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/insideship/surfaces.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "fcada04d5d6bf768855cdf01cdebb5f48e3deaebfb1c3f16455b80be8f31f3c6",
+      "source": "tools/emerald-world/assembly/families/insideship/surfaces.mjs"
+    },
+    "tools/emerald-world/assembly/families/islandharbor/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "d695944fce1fb997e51a23bfa8a2a4c01eafb5eb60b9c9a72dd8b3f948cab86a",
+      "source": "tools/emerald-world/assembly/families/islandharbor/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/lab/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "8a51698fcd8f2a602361e6bc12dec610d9f1f9c085db38492d45a229e1d5162a",
+      "source": "tools/emerald-world/assembly/families/lab/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/lavaridge/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "174672727f4a2642d519e8f5507bdacae6e4945d0140b0fe5a14e020a474a2c0",
+      "source": "tools/emerald-world/assembly/families/lavaridge/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/lavaridgegym/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "e65bea7835d9d7df3b309f8e02fa178041fbeb18a1484772afb9a0bc902e5d95",
+      "source": "tools/emerald-world/assembly/families/lavaridgegym/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/lilycove/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "03cb61c52786d2587daaebfd84ebfcb95bd47c96da99e7ec35ad1eaf7fd74d6a",
+      "source": "tools/emerald-world/assembly/families/lilycove/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/lilycovemuseum/daylight.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "bb912dcfbea129dd828fef01790e12135fc9e0e2846e49ebc110f9ad201910cf",
+      "source": "tools/emerald-world/assembly/families/lilycovemuseum/daylight.mjs"
+    },
+    "tools/emerald-world/assembly/families/lilycovemuseum/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "01c5e4f15190a823f004459929c12d6cf3fc76ef5c7ad1e11919bebdc0f00bb9",
+      "source": "tools/emerald-world/assembly/families/lilycovemuseum/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/mauville/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "ce7f48eea95fc2da29d9d948fff5e1fd466b451e5bcc04560f5ed3e2808a2beb",
+      "source": "tools/emerald-world/assembly/families/mauville/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/mauvillegamecorner/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "9388d60147deeddc8cef30dd95d4938da12488b1eafd7771a5a9cb083f89f8c0",
+      "source": "tools/emerald-world/assembly/families/mauvillegamecorner/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/mauvillegym/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "ec894596fc40b6895acc12dcf724738175b9680b8d0f975784a009930ef6a51c",
+      "source": "tools/emerald-world/assembly/families/mauvillegym/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/meteorfalls/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "07e77b81409ef8c7fa8ed46b0bae7fd5e618565d9a389d026811bc58eab71d52",
+      "source": "tools/emerald-world/assembly/families/meteorfalls/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/miragetower/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "0aa8d3227b5bf3aa37dbceb5cc7d90bcd13beaa73b20b21fea7d1c936d8315cb",
+      "source": "tools/emerald-world/assembly/families/miragetower/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/miragetower/relief.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "c5ba012232b4b7f4f20d80599f48bac56ac851a952078d0fa30675d6deb783af",
+      "source": "tools/emerald-world/assembly/families/miragetower/relief.mjs"
+    },
+    "tools/emerald-world/assembly/families/miragetower/sand.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "8c001d219bf44df54241760525de154bec81b31c72cca914aec2bb28ca603575",
+      "source": "tools/emerald-world/assembly/families/miragetower/sand.mjs"
+    },
+    "tools/emerald-world/assembly/families/mossdeep/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "28e9763e9db812ff224348e37f284dcce1ea8d14e156759a9a1ed762b8e4cd1c",
+      "source": "tools/emerald-world/assembly/families/mossdeep/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/mossdeepgamecorner/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "215bdcf99a57fbaf1f0a26c7fe44762f466b9766014a311d8f1ae37e703c465b",
+      "source": "tools/emerald-world/assembly/families/mossdeepgamecorner/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/mossdeepgym/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "6804a1faade9c638cb2e98dc5c5b310ecdafda027cf26fa21f3800bbf8f45f82",
+      "source": "tools/emerald-world/assembly/families/mossdeepgym/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/mysteryeventshouse/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "20296b976348ff830cb10a2cadd869e46233c5dd66c83693d34b56aba94ae5d6",
+      "source": "tools/emerald-world/assembly/families/mysteryeventshouse/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/navelrock/caldera.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "c29e3a8b642a05a2d8686e7ec16e306c0fe8933c91a65d6e712cccfcb809b5ce",
+      "source": "tools/emerald-world/assembly/families/navelrock/caldera.mjs"
+    },
+    "tools/emerald-world/assembly/families/navelrock/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "4990dba974be1b6d5c23df2e2dbbb0b8d14b86d249af180769bca91bda12a9f8",
+      "source": "tools/emerald-world/assembly/families/navelrock/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/oceanicmuseum/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "e2fcec2ccfd664368c72b7c67fae2da190303627ed237144768e3989f2338bfb",
+      "source": "tools/emerald-world/assembly/families/oceanicmuseum/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/pacifidlog/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "1521a2e08e6d524f7b112f07b8838db0c8a71622b5499b008dff0f16f013ef3f",
+      "source": "tools/emerald-world/assembly/families/pacifidlog/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/petalburg/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "0b57c6a87b9823fc00c9cf872a371679e0ff16b25f01e909af308ac01aa3df2d",
+      "source": "tools/emerald-world/assembly/families/petalburg/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/petalburggym/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "1e5c4602e21afba3450723ee1598aedc81e2d52eef09298d8aa88795b33098be",
+      "source": "tools/emerald-world/assembly/families/petalburggym/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/pokemoncenter/joinery.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "caece701d46175fe6fa926c2b15d52de439a4147d14ce34ea86e8abdfaaff552",
+      "source": "tools/emerald-world/assembly/families/pokemoncenter/joinery.mjs"
+    },
+    "tools/emerald-world/assembly/families/pokemoncenter/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "bca905457932b689541fbbf99099fc1df65d80cb946b79775136e6e5e75555fd",
+      "source": "tools/emerald-world/assembly/families/pokemoncenter/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/pokemondaycare/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "92bc4e246894e7e2e1d5f6204a8eca7806697dac5247d9e1f14523911cd91433",
+      "source": "tools/emerald-world/assembly/families/pokemondaycare/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/pokemonfanclub/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "0dd115bf909f620273fc11d28a00e1117817fc12089c69d45f3607de166e42bd",
+      "source": "tools/emerald-world/assembly/families/pokemonfanclub/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/pokemonschool/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "d63ff473ebd0c3ea5d12c14deb2e68ce179b210779579ff50b944c0aed54e8d2",
+      "source": "tools/emerald-world/assembly/families/pokemonschool/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/prettypetalflowershop/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "58b3f19137d9bfcc89521528870d0bb351b6bbf5d70a5792cf5832b2020f125b",
+      "source": "tools/emerald-world/assembly/families/prettypetalflowershop/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/rustboro/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "502b25f76e46401d1134929571c07789061d3eeda83627bd4be4aa029fdaf45c",
+      "source": "tools/emerald-world/assembly/families/rustboro/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/rustborogym/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "915603e3368f33649a1375c219da0d79130f67f7c4e19f4f42cbbc505bc562c9",
+      "source": "tools/emerald-world/assembly/families/rustborogym/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/rusturftunnel/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "2aaad7e1885170720bdb3cfcd0d8b98e43f1091c789d186ce248766c65b4ba80",
+      "source": "tools/emerald-world/assembly/families/rusturftunnel/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/seashorehouse/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "9d7d2ba62ba264dcbba913e3687d0a88d57927430e12126a24f4b3e2450aaff8",
+      "source": "tools/emerald-world/assembly/families/seashorehouse/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/secretbase/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "71d009b0ca95cb146253192d95f5411d64cfcccba07165fde7df088ae22c3d5e",
+      "source": "tools/emerald-world/assembly/families/secretbase/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/shop/joinery.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "722a3cbb51163c1a4cf943ef6cab14e17861304481fb63dda3eb212b09570ff5",
+      "source": "tools/emerald-world/assembly/families/shop/joinery.mjs"
+    },
+    "tools/emerald-world/assembly/families/shop/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "134cdc1726fb8f24bb4e627c2a209372da3e2dbdbf92ec75b63f9bec8dbe38a8",
+      "source": "tools/emerald-world/assembly/families/shop/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/slateport/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "c9c99cf811702ad55b8a277f82ff634793f3c4b0ceab2e3045e937375d0a5936",
+      "source": "tools/emerald-world/assembly/families/slateport/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/sootopolis/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "49f177924cfca84b49dd411360e6cd88da299aca4fe2ccd180f4997797629f93",
+      "source": "tools/emerald-world/assembly/families/sootopolis/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/sootopolisgym/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "e09bb2c6acb23e349d6a1482df2b630652b9ef17038fc934a173a848902806fb",
+      "source": "tools/emerald-world/assembly/families/sootopolisgym/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/trainerhill/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "9b3d8c5c6e7c3366685830cb0bc4ae7ebd124a3f47eb4c83851fcc97a227c3ec",
+      "source": "tools/emerald-world/assembly/families/trainerhill/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/trickhousepuzzle/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "7a3e6a6d5e2a54308b4ee4dc1d04a72cfa2df6e5c2660c3adc6903f2b69ca65a",
+      "source": "tools/emerald-world/assembly/families/trickhousepuzzle/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/underwater/basin.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "6de7f4ed293ff73badc22f5003a99b9bb460394dc6830901c6bbecec82ef9fea",
+      "source": "tools/emerald-world/assembly/families/underwater/basin.mjs"
+    },
+    "tools/emerald-world/assembly/families/underwater/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "d6be370ac375c542002dfc63a24d4baf83b1ca97aa0af6db68bc9b3c21911d7c",
+      "source": "tools/emerald-world/assembly/families/underwater/paint.mjs"
+    },
+    "tools/emerald-world/assembly/families/unionroom/paint.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "646168a0c9b7b417203f38752e57e7263fee186900139780a9acf719caa5daba",
+      "source": "tools/emerald-world/assembly/families/unionroom/paint.mjs"
+    },
+    "tools/emerald-world/assembly/houses/cottage.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "ed63c1d65bfd0d88f8f3bff7f9f0c21f6449ed0d281e7c6b1f58e15780b4cb14",
+      "source": "tools/emerald-world/assembly/houses/cottage.mjs"
+    },
+    "tools/emerald-world/assembly/outfits/roles.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "ac482914a0c66d5422dd7cc0ccf258b0e8a1d550f199d99cac34d6e7a528296b",
+      "source": "tools/emerald-world/assembly/outfits/roles.mjs"
+    },
+    "tools/emerald-world/assembly/reader/read.py": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "20d2c7afa32bf0ebab2e96e2278b1045284e2c516c020ef17c4dea4e2309c2c5",
+      "source": "tools/emerald-world/assembly/reader/read.py"
+    },
+    "tools/emerald-world/assembly/switches/circuit.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "c05fac7e27abb709c7dce9f01d0f66a99e3de35a2ae9827f37da133ca9179c91",
+      "source": "tools/emerald-world/assembly/switches/circuit.mjs"
+    },
+    "tools/emerald-world/build.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "b807bf82c4cb44adbf71cba8834ebd37091b9d2585c4943ff3cd460e71534193",
+      "source": "tools/emerald-world/build.mjs"
+    },
+    "tools/emerald-world/catalog.json": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "852e3209064cd8bf3a2caaac5269e41e468bcc703151adf79d96503f4af83bdb",
+      "source": "tools/emerald-world/catalog.json"
+    },
+    "tools/emerald-world/foliage/Bake.swift": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "c6104e23ee2416eb3e1e2803409bf1b2d3e7e69710712618c12a46f788db77fd",
+      "source": "tools/emerald-world/foliage/Bake.swift"
+    },
+    "tools/emerald-world/foliage/borders.py": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "57bb38fedc45b5043cced7b7c194846acf32ae1541b92bdc4b4edc3352e75af9",
+      "source": "tools/emerald-world/foliage/borders.py"
+    },
+    "tools/emerald-world/foliage/build.py": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "92a820ca9946873d86faba2d64f847895bb5ccd56334f781a2cf95b4c73b1876",
+      "source": "tools/emerald-world/foliage/build.py"
+    },
+    "tools/emerald-world/foliage/fields.py": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "0dce38eebace28e5f66b20c54eb24437b16708681f08f273411ce0b4b0b1e88a",
+      "source": "tools/emerald-world/foliage/fields.py"
+    },
+    "tools/emerald-world/foliage/groveCheck.py": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "0053de60153d2fda10b70a0d51864d8ec5486bd38fd6dddfddf40336b0cb25f5",
+      "source": "tools/emerald-world/foliage/groveCheck.py"
+    },
+    "tools/emerald-world/foliage/test_fields.py": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "aafdef21f202eb6b400c3220e3c09b5ef6d6ff74a30f1ecfe2c0fbed7bb4de38",
+      "source": "tools/emerald-world/foliage/test_fields.py"
+    },
+    "tools/emerald-world/models/bloom.py": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "f9e960e2eb436e6ee53476e7b0811bb1986813856c80027b92b784ba2fe903ca",
+      "source": "tools/emerald-world/models/bloom.py"
+    },
+    "tools/emerald-world/models/glade.py": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "efedbac49b8e128a7bad4bbbed3930d2c27239b2865b3ce8f854f710ef50d97b",
+      "source": "tools/emerald-world/models/glade.py"
+    },
+    "tools/emerald-world/models/house.py": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "ec63b73c1bd4d10b6f64a5f372f75e7966588cc5f2e2ca32b9d9a3c933b23beb",
+      "source": "tools/emerald-world/models/house.py"
+    },
+    "tools/emerald-world/package-lock.json": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "383162196076bf3d9f54c2385f6b10b458c555476855eb874ecbbc89fb074abb",
+      "source": "tools/emerald-world/package-lock.json"
+    },
+    "tools/emerald-world/package.json": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "b408f5a20a0360ac029a679c32b8cd45cecce90f7572243054492bc58cef002b",
+      "source": "tools/emerald-world/package.json"
+    },
+    "tools/emerald-world/sample.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "7cc2fa59bc2d31975e7f213bb285b0648b34e1d4c5ac8d53a6c82c1eaed23d46",
+      "source": "tools/emerald-world/sample.mjs"
+    },
+    "tools/emerald-world/scenery/alternate-layouts.json": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "9969dda0f8775981cf40bd9d07bf3d9d88da1d1ff7ce9465a68f0adefe4643a5",
+      "source": "tools/emerald-world/scenery/alternate-layouts.json"
+    },
+    "tools/emerald-world/scenery/boulder.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "dc9f9dc9159892b4f743cbf826358432ba9b8a39e738f494701fe4fb8040da06",
+      "source": "tools/emerald-world/scenery/boulder.mjs"
+    },
+    "tools/emerald-world/scenery/export.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "d62704d4acd56adce55ca498e43000fc98f2015accbedbaf1aee4f4daf7ecf29",
+      "source": "tools/emerald-world/scenery/export.mjs"
+    },
+    "tools/emerald-world/scenery/ferry.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "808327644eaaa58bb75e1f2bcf1776b8087d415059b0754bca3b45849d810256",
+      "source": "tools/emerald-world/scenery/ferry.mjs"
+    },
+    "tools/emerald-world/scenery/flora.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "74b05d2b1b05c2e0da8694ac0dfeb20920aa4d87e255ba03833b73a80f9b088e",
+      "source": "tools/emerald-world/scenery/flora.mjs"
+    },
+    "tools/emerald-world/scenery/floraEdge.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "3ca6f3431ddc56a1eca9803e0feb258bf30014147fca880b333213511dc24cb5",
+      "source": "tools/emerald-world/scenery/floraEdge.mjs"
+    },
+    "tools/emerald-world/scenery/floraStyle.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "8567ebe5848843f7dd567773ff67787900a3f5e34afe9b6782c1a05be473b673",
+      "source": "tools/emerald-world/scenery/floraStyle.mjs"
+    },
+    "tools/emerald-world/scenery/interiorKit.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "c90ed81b4f750017a7796fa0f0d2346a2251f1be36611e648c6e3288f7ae0de3",
+      "source": "tools/emerald-world/scenery/interiorKit.mjs"
+    },
+    "tools/emerald-world/scenery/labProps.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "3f25af19baf73a81f5b6e4a343d8dd6785b4b4265cf048fa130d56c0540f903c",
+      "source": "tools/emerald-world/scenery/labProps.mjs"
+    },
+    "tools/emerald-world/scenery/leagueDoors.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "adfa0a7e31a1e610bd9eebad51c5e72abc334811d835d310b66fd792d50a5961",
+      "source": "tools/emerald-world/scenery/leagueDoors.mjs"
+    },
+    "tools/emerald-world/scenery/ledgeLand.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "70143a840e40a00d3bf581cfb4b34481fc02c47b9f806f0f26166d9470caeb33",
+      "source": "tools/emerald-world/scenery/ledgeLand.mjs"
+    },
+    "tools/emerald-world/scenery/natureFlora.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "fef52bddcc86689f8490bc9a03aaa0ce6c72709a9f280287207baf2325d2a2e6",
+      "source": "tools/emerald-world/scenery/natureFlora.mjs"
+    },
+    "tools/emerald-world/scenery/natureKit.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "3164dd55d6194237b6f8230434fad7ccb8d60f38026dcc51e9950e4a85103bbb",
+      "source": "tools/emerald-world/scenery/natureKit.mjs"
+    },
+    "tools/emerald-world/scenery/natureLand.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "fb0e67154c3739d617792a28a307b6e4934526d0e371ec9221725989b219158a",
+      "source": "tools/emerald-world/scenery/natureLand.mjs"
+    },
+    "tools/emerald-world/scenery/obstacle.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "28f97ebcbab29b8022fbb18ff5cf8c69a2435092044a1832ee0a665dc6480460",
+      "source": "tools/emerald-world/scenery/obstacle.mjs"
+    },
+    "tools/emerald-world/scenery/props.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "bab883d2268783cd3434200394b41a1dccc47f6060d246973cf9c2ef60be8294",
+      "source": "tools/emerald-world/scenery/props.mjs"
+    },
+    "tools/emerald-world/scenery/region.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "4320e135a5e5fda203f4ff82d81bcbb6049e4b923a9cdea5a4af5236eb11ba68",
+      "source": "tools/emerald-world/scenery/region.mjs"
+    },
+    "tools/emerald-world/scenery/regionBrush.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "1f25c2428ab8fe16ca21a34604888f65929dd091a16a6807889d70e00fa7064f",
+      "source": "tools/emerald-world/scenery/regionBrush.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.0.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "cc209128b382be58d66b9915a33340567614c3bce69bae9709d1d48d8bebe1bc",
+      "source": "tools/emerald-world/scenery/regions/0.0.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.1.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "69f3da1a9630722d014bbc70e39bd7e5985c8ca5a530e2b3056aae72628613e7",
+      "source": "tools/emerald-world/scenery/regions/0.1.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.10.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "715fef4d9436a9ff4102c34a51272e5574c5439edfc52816572f67f7a460826d",
+      "source": "tools/emerald-world/scenery/regions/0.10.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.11.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "904c0efddb4fd31577a5dd96c3777789b9b69fe68ec38759ca75de7ac46c5dfd",
+      "source": "tools/emerald-world/scenery/regions/0.11.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.12.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "bc3f97fdbd9a4c592404018810d92b9d554bcd51b9ed7c6602872d512253896b",
+      "source": "tools/emerald-world/scenery/regions/0.12.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.13.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "24824fee8a4dd500e016a539181276b0219ef0a02d878f7b019abb9a37bb18ed",
+      "source": "tools/emerald-world/scenery/regions/0.13.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.14.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "956e13b72ea2104737fc3d82f9cd513920093f847c0ba8b2b2e397addb8e4e58",
+      "source": "tools/emerald-world/scenery/regions/0.14.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.15.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "9debb34144e8ab09e09763d6bdf5c65d6ee5ba3c1fbedb0e26a4e9db935e44c0",
+      "source": "tools/emerald-world/scenery/regions/0.15.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.16.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "4a8ed04cc82c277fe3d8613fd15f81eb78230a1e9e436c189810eb028dd139c3",
+      "source": "tools/emerald-world/scenery/regions/0.16.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.17.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "09d84069956b50416a947b5a71462a869f4eda4fc6bccc28c1b5c59409cb67c7",
+      "source": "tools/emerald-world/scenery/regions/0.17.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.18.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "6e0fa535bc0295ae1d03254a0d381fd2532cb8398f8b3823542d3f3898dfbd8b",
+      "source": "tools/emerald-world/scenery/regions/0.18.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.19.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "2cbadd81eea0291d8f0c00dc807cad33d01652ecfc255b0843ee778265d84ac2",
+      "source": "tools/emerald-world/scenery/regions/0.19.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.2.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "4364dab85f65b88a85a986d75cfcc007bc687309066b25fbdc15103161550bbd",
+      "source": "tools/emerald-world/scenery/regions/0.2.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.20.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "622244c403a38fe2514d8314a812cae18c9258f8e96e42dddf19644e72389a14",
+      "source": "tools/emerald-world/scenery/regions/0.20.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.21.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "31b4a29f2334023f3ca7f57674eb1ccb8d71064364bdbd3a73253226aab30167",
+      "source": "tools/emerald-world/scenery/regions/0.21.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.22.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "a838ef6e1bb9de4138b8b20ce5964ef494c804d63818113b8d63a7a16407a8b7",
+      "source": "tools/emerald-world/scenery/regions/0.22.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.23.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "636b5ac1cf9bf6ed0d293d322ede500de3c293adc2ecd1c872041e9c9d160ad7",
+      "source": "tools/emerald-world/scenery/regions/0.23.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.24.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "e1fb9f0a7d420aa44e77e05fdc0fd7d45b41b09d332d5ea277cc089fc12a2730",
+      "source": "tools/emerald-world/scenery/regions/0.24.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.25.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "9884372965b5eca19183abbf1a7dda719ce585143ba86da13800978caf25d19f",
+      "source": "tools/emerald-world/scenery/regions/0.25.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.26.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "0cb30f56cdc829a55d2f144a54b9de03aca97fd0030716958261c9607378724a",
+      "source": "tools/emerald-world/scenery/regions/0.26.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.27.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "84636903dcee78612642419358bad8ebc2a936ef5d7c37c82db924a3da43d658",
+      "source": "tools/emerald-world/scenery/regions/0.27.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.28.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "e7ce10eb145de1ab47225b8afe83e6f4b862b88a9bc0cba3db0958d2bac8dadd",
+      "source": "tools/emerald-world/scenery/regions/0.28.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.29.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "1489915861a7831c179a4a98d80ed4d5a82d0fb83318ee73416691e127d8f242",
+      "source": "tools/emerald-world/scenery/regions/0.29.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.3.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "497b372dc3aecd3c0ea3e663395455ad333ed1c32b7056281c96a3f639a3b43b",
+      "source": "tools/emerald-world/scenery/regions/0.3.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.30.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "99460192e7d38625d4eed8acc689553e79732c46a30b3a44177c34fef669c5a3",
+      "source": "tools/emerald-world/scenery/regions/0.30.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.31.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "cdb896affe9c2eb7c749fcd1f78e3f48471999b341e6451f87ed893f8e75d7a1",
+      "source": "tools/emerald-world/scenery/regions/0.31.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.32.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "a53099ca5e60dc0ad6040b7058c0c293d3e28007d89e775a8dcb9c5ed59b0856",
+      "source": "tools/emerald-world/scenery/regions/0.32.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.33.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "3be28352872938e7b20907224fa9de10e597dd5395bc3c3c817df4506670f0b2",
+      "source": "tools/emerald-world/scenery/regions/0.33.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.34.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "3388e40b67f791cceeaa7be90fc11045cbb875b2f54469a200b0ab74b34698c8",
+      "source": "tools/emerald-world/scenery/regions/0.34.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.35.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "75e4b393256443da6e9a285ce014228117ce75d445262ce32ab02e06fd0c60fb",
+      "source": "tools/emerald-world/scenery/regions/0.35.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.36.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "31e3a6e2136902b231219f90bfc5fdd10d622661bba0d8e0c41703f3460aa2e6",
+      "source": "tools/emerald-world/scenery/regions/0.36.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.37.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "2518831b81c1bbad568c65d90f3de4feb60963c729720dfca2f97a80fc5483ee",
+      "source": "tools/emerald-world/scenery/regions/0.37.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.38.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "5ed2adb942aa18d8c86a222e81cca7e500f6fa65874d3dbfe650b2fbc9658c95",
+      "source": "tools/emerald-world/scenery/regions/0.38.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.39.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "a3c09e304be2072e03fb600a0a0fc746f218b9075354614fab1561d38b642388",
+      "source": "tools/emerald-world/scenery/regions/0.39.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.4.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "2830d1fb42af3ef1420b32624b7fbdb2148902023058874d740b3ecf612bb6a1",
+      "source": "tools/emerald-world/scenery/regions/0.4.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.40.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "2ff8937dcbe4044ccbbafcc23e1646717f21e0294a68edeeeea7738712df5808",
+      "source": "tools/emerald-world/scenery/regions/0.40.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.41.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "a626d16486807b62f4f336cd8e231adbbe0374ee6e7f33c89d14d57a60b07999",
+      "source": "tools/emerald-world/scenery/regions/0.41.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.42.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "32bab04ce359c1b1b59ab6f2fec9ecd77c8ede9d9ca795b4a02c5aa2ec66e9d1",
+      "source": "tools/emerald-world/scenery/regions/0.42.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.43.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "9826934dc9b26a7877a6332e49d38d3b07a7c52dbb58308a7e50505b6c1f8182",
+      "source": "tools/emerald-world/scenery/regions/0.43.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.44.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "1f197be13c12aec87054797bd08e8f606205b113ad277a65a47413e2d2ff5116",
+      "source": "tools/emerald-world/scenery/regions/0.44.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.45.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "6b5505c607bd8b1a42018e4f3dac90151d79e4d7d26a311bde62a1c55e68810d",
+      "source": "tools/emerald-world/scenery/regions/0.45.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.46.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "18e2c36e96e460ff32f30b8b8902c5ba09aa89b2e81bb8d3a26c22760af77bfe",
+      "source": "tools/emerald-world/scenery/regions/0.46.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.47.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "7b941243566d132910fedbaac2eb926b957dfc28392f8bc4871361181d9ae281",
+      "source": "tools/emerald-world/scenery/regions/0.47.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.48.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "c4394090b052d1641918056c009ed90d667a34a40a28de71eb37d44c1b2f0f4b",
+      "source": "tools/emerald-world/scenery/regions/0.48.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.49.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "5cc24d0837efd5215213911b930b208cd8145e8a0168d1ff32d6a2c0edc43504",
+      "source": "tools/emerald-world/scenery/regions/0.49.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.5.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "b7e679d5a27585d73f2d1966102d730316caf0ea68edcdfe09ea20f340d719e7",
+      "source": "tools/emerald-world/scenery/regions/0.5.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.50.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "42fac15592b10cb8461b8d6658a10aa9531c833cdb5b6249d38b73341ed15925",
+      "source": "tools/emerald-world/scenery/regions/0.50.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.51.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "f10e3bfa3dcf5995d433e319d830964ecb0d16fa42d07b0797758ef4a658b463",
+      "source": "tools/emerald-world/scenery/regions/0.51.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.52.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "9d2a46021d202a38e4f4bc1e24a3476baf2d34ab96a905556a2e650f2e9ffa18",
+      "source": "tools/emerald-world/scenery/regions/0.52.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.53.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "883a5d15656eeef98e95ba86f4cf2bffd57b18e8e3f9f0b99988ceaed5715a7f",
+      "source": "tools/emerald-world/scenery/regions/0.53.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.54.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "4074b9e3841ce30bba4396107d1afe9e0bdfcd212b86f6d365d99db4c8b2996f",
+      "source": "tools/emerald-world/scenery/regions/0.54.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.55.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "9e00cc0787f5e985064733e0b21f31e34fdbad3d875081a0defb607875c5e0a9",
+      "source": "tools/emerald-world/scenery/regions/0.55.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.56.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "055c62f46efdd44d014923c0d2a5c481a3e734d8addbf0aecdea48a9f166496f",
+      "source": "tools/emerald-world/scenery/regions/0.56.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.6.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "5e5e09e32390cafe67d69b000e5b00dbbf114132a52f633d4649b9f980edc8d9",
+      "source": "tools/emerald-world/scenery/regions/0.6.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.7.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "f28e59b74db4605a0d30ac933f5dc7c9b15c08467890a8155fdea9b438b0bfb2",
+      "source": "tools/emerald-world/scenery/regions/0.7.mjs"
+    },
+    "tools/emerald-world/scenery/regions/0.8.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "12ec0ed903799f4c886794e8acef01554c3edd129243a6dca0815d0ac80b6bf4",
+      "source": "tools/emerald-world/scenery/regions/0.8.mjs"
+    },
+    "tools/emerald-world/scenery/regions/1.0.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "529bfc5a81b0523d3af741df9a34b05cfc475f236e1f57f2cacecf9ae512a222",
+      "source": "tools/emerald-world/scenery/regions/1.0.mjs"
+    },
+    "tools/emerald-world/scenery/regions/1.1.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "85dd9be7552046a6ad77bf1e526393e9c3ccff60635336f640109198e15f73f8",
+      "source": "tools/emerald-world/scenery/regions/1.1.mjs"
+    },
+    "tools/emerald-world/scenery/regions/1.2.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "a94532f298b5ad8e00378e21fad8f9f136cfff394186d6c9d50da342cf50bd98",
+      "source": "tools/emerald-world/scenery/regions/1.2.mjs"
+    },
+    "tools/emerald-world/scenery/regions/1.3.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "85f845857348dd49831398fb6d6ea7de95df889f0909d7c8703bbbc05112f688",
+      "source": "tools/emerald-world/scenery/regions/1.3.mjs"
+    },
+    "tools/emerald-world/scenery/regions/1.4.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "bda332b82e7fad64791cf07bcf9ee0d45926b10f7b1f98d6844de12dd265117b",
+      "source": "tools/emerald-world/scenery/regions/1.4.mjs"
+    },
+    "tools/emerald-world/scenery/regions/10.0.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "e551c21238c154abea9f0b8079b2257fcf2027d5da2390963dca542e975d08a1",
+      "source": "tools/emerald-world/scenery/regions/10.0.mjs"
+    },
+    "tools/emerald-world/scenery/regions/10.1.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "67c844994055b6dce00098396ec5480b9bef5706a25a31a12f8dc7d04c0fcee4",
+      "source": "tools/emerald-world/scenery/regions/10.1.mjs"
+    },
+    "tools/emerald-world/scenery/regions/10.2.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "15f07d86cf2947b0aa9ced69c3fa923d90192956516e7c364bf6a10e78864ed7",
+      "source": "tools/emerald-world/scenery/regions/10.2.mjs"
+    },
+    "tools/emerald-world/scenery/regions/10.3.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "752c8d5c216b1ca9e4b5e464a5445d6b98aaa0324d2e3845b12acbc640eae6ce",
+      "source": "tools/emerald-world/scenery/regions/10.3.mjs"
+    },
+    "tools/emerald-world/scenery/regions/10.4.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "25bbbfe1def5726a61dacf3ea4c4ad779e260483d59b44b5e19e10d0c20f2153",
+      "source": "tools/emerald-world/scenery/regions/10.4.mjs"
+    },
+    "tools/emerald-world/scenery/regions/10.5.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "475e13f82cd0b6bf7c173d53c8f93e71d6dbe5c1d8ba83f3b394c67f4f096f27",
+      "source": "tools/emerald-world/scenery/regions/10.5.mjs"
+    },
+    "tools/emerald-world/scenery/regions/10.7.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "42a5aacaba8c30bb58a1b3698082d20a93c907b5482f68f4c2dc170c2681e6ea",
+      "source": "tools/emerald-world/scenery/regions/10.7.mjs"
+    },
+    "tools/emerald-world/scenery/regions/11.0.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "5e2a2a6a68110d888a226a5151af4995866e52d9be56dbf17c0e8ce90e578dfb",
+      "source": "tools/emerald-world/scenery/regions/11.0.mjs"
+    },
+    "tools/emerald-world/scenery/regions/11.1.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "188c311cb9babefb5eafab5d36806093e3bb08e4fe5e1f9a89346fd588c5b0bb",
+      "source": "tools/emerald-world/scenery/regions/11.1.mjs"
+    },
+    "tools/emerald-world/scenery/regions/11.10.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "763e2b04d316ac88d578edfb6bddc1ea416263808514ab521d29794d030ac89c",
+      "source": "tools/emerald-world/scenery/regions/11.10.mjs"
+    },
+    "tools/emerald-world/scenery/regions/11.11.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "cafcd277a50b1345d366d7b7cc219572c71b26345f1be85e2a889471221b3843",
+      "source": "tools/emerald-world/scenery/regions/11.11.mjs"
+    },
+    "tools/emerald-world/scenery/regions/11.12.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "63901cd60888f413b4196d8df82f7f6615505aad0cb29f50a9786bfb5a3e2941",
+      "source": "tools/emerald-world/scenery/regions/11.12.mjs"
+    },
+    "tools/emerald-world/scenery/regions/11.13.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "db7c207ec62abeea3c5fd740fd2ee0b2fc4e402145ff58cab1236672b0b73d27",
+      "source": "tools/emerald-world/scenery/regions/11.13.mjs"
+    },
+    "tools/emerald-world/scenery/regions/11.14.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "7dcc27a63c49f35660ff501c1e5d2289fdeadd207cddc3298bcfb7e977f8b210",
+      "source": "tools/emerald-world/scenery/regions/11.14.mjs"
+    },
+    "tools/emerald-world/scenery/regions/11.15.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "31a347c346d3ef95e744fc16b2b357fc0e6be6ddd13d6cb28c617ae36313c9e8",
+      "source": "tools/emerald-world/scenery/regions/11.15.mjs"
+    },
+    "tools/emerald-world/scenery/regions/11.16.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "cb4aad1288ced04062697ba465aeb603e955b71551eb93a7241e34a93192b36f",
+      "source": "tools/emerald-world/scenery/regions/11.16.mjs"
+    },
+    "tools/emerald-world/scenery/regions/11.2.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "db80fb9f936bf287e5bfe0c406f9dc05f0bc3316bc17c23d4842a7fe952bcb5d",
+      "source": "tools/emerald-world/scenery/regions/11.2.mjs"
+    },
+    "tools/emerald-world/scenery/regions/11.3.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "2abd1fe611c6ee2612d8f4b1dc8595a5d49fe2ec3b50d6073be10b05ae892956",
+      "source": "tools/emerald-world/scenery/regions/11.3.mjs"
+    },
+    "tools/emerald-world/scenery/regions/11.4.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "c9c8a249b2c189c7bfc425bcbb6f846b5085ae822fe6c4ed220191ade03de084",
+      "source": "tools/emerald-world/scenery/regions/11.4.mjs"
+    },
+    "tools/emerald-world/scenery/regions/11.5.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "590f7fcb3d7060b390b70e2cceea298782a95abb11ddccb8ab5d60b6c20229d0",
+      "source": "tools/emerald-world/scenery/regions/11.5.mjs"
+    },
+    "tools/emerald-world/scenery/regions/11.6.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "78045a3ce5f87ed234b40f2f6e96fdcf19b7312e5e9fdd23b0f257b66407cbd5",
+      "source": "tools/emerald-world/scenery/regions/11.6.mjs"
+    },
+    "tools/emerald-world/scenery/regions/11.7.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "690bb7402ed28558f4634fe8d6b506375d5f165f29db3f8e5ed0704e936e064b",
+      "source": "tools/emerald-world/scenery/regions/11.7.mjs"
+    },
+    "tools/emerald-world/scenery/regions/11.8.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "2ae47cf609e6e8dcb2b08c4436395698010a19f84685f6cd109cba4d916218a3",
+      "source": "tools/emerald-world/scenery/regions/11.8.mjs"
+    },
+    "tools/emerald-world/scenery/regions/11.9.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "263f9eb35e10b5acfa6b3f9a14cda782c16552a145d1fd09e88b00628bca2fba",
+      "source": "tools/emerald-world/scenery/regions/11.9.mjs"
+    },
+    "tools/emerald-world/scenery/regions/12.1.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "c1157a0b94035998c45576f59741a2f8f1d701fe9ba335d972089fdba283a1ff",
+      "source": "tools/emerald-world/scenery/regions/12.1.mjs"
+    },
+    "tools/emerald-world/scenery/regions/12.2.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "9b408bd0c0bbc52591d0eaa061099de8ba73a5f92a48ec18b1a35ad5aa56ba49",
+      "source": "tools/emerald-world/scenery/regions/12.2.mjs"
+    },
+    "tools/emerald-world/scenery/regions/13.16.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "0fdfc856bfa4746a648f9c069f8a77203ea398fd52aa87795a1e7b784a853c3c",
+      "source": "tools/emerald-world/scenery/regions/13.16.mjs"
+    },
+    "tools/emerald-world/scenery/regions/13.17.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "2e2b0a7a0a219159c3288cbfc04d6bd0d2692421e90b106f63b2b5e89cf153d6",
+      "source": "tools/emerald-world/scenery/regions/13.17.mjs"
+    },
+    "tools/emerald-world/scenery/regions/13.18.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "be593ef6f4b03567fff10605ff0a45a61123ac81ddfa60d807fa974cf09f0e5f",
+      "source": "tools/emerald-world/scenery/regions/13.18.mjs"
+    },
+    "tools/emerald-world/scenery/regions/13.19.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "6c150af720913efcf47f57d1aa7ec4054b04af4e0d774c7e521fe849b2dd2fcb",
+      "source": "tools/emerald-world/scenery/regions/13.19.mjs"
+    },
+    "tools/emerald-world/scenery/regions/13.20.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "e703a55a2916859f7c319907a87495a89c11ddbd93fd17240779ceae550a613f",
+      "source": "tools/emerald-world/scenery/regions/13.20.mjs"
+    },
+    "tools/emerald-world/scenery/regions/13.21.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "5909c7eae097cbae6d9a4949ed15c3af40611b3d029ab081d7c007a82df257e1",
+      "source": "tools/emerald-world/scenery/regions/13.21.mjs"
+    },
+    "tools/emerald-world/scenery/regions/13.22.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "558467564b08765389e04a074ab0ecc7f1defe6c18c861169bfa322a3483bbf4",
+      "source": "tools/emerald-world/scenery/regions/13.22.mjs"
+    },
+    "tools/emerald-world/scenery/regions/13.6.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "dbe19419518affdb3126982cba891b11318556a6c66510d7cd6481cb59937387",
+      "source": "tools/emerald-world/scenery/regions/13.6.mjs"
+    },
+    "tools/emerald-world/scenery/regions/14.0.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "3e1d04a503c9f00ff05a2f87248e4439873de0cdb8888f73597606ead7d08e0a",
+      "source": "tools/emerald-world/scenery/regions/14.0.mjs"
+    },
+    "tools/emerald-world/scenery/regions/14.10.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "57da4c6216a4ce6b138bb29732b3c68920b10e043d760cb5e82ca9339c083ea7",
+      "source": "tools/emerald-world/scenery/regions/14.10.mjs"
+    },
+    "tools/emerald-world/scenery/regions/14.3.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "c2501874ede0a10a0cf2458edbfa8a78c37728643608380234ec83e7d21354b9",
+      "source": "tools/emerald-world/scenery/regions/14.3.mjs"
+    },
+    "tools/emerald-world/scenery/regions/14.7.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "3d863b4a7cd34e91e414e9ee8865c4021d4e4d5ece6c7642742478a4d5163b7b",
+      "source": "tools/emerald-world/scenery/regions/14.7.mjs"
+    },
+    "tools/emerald-world/scenery/regions/14.9.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "33d764b6995d62160bca88bb66c743e4aed08d4630ec072de2f8701f0739f045",
+      "source": "tools/emerald-world/scenery/regions/14.9.mjs"
+    },
+    "tools/emerald-world/scenery/regions/15.0.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "4b442e3d82765e219be52bfd058959a8afb0731149fbe436bf3b9c21119f29d9",
+      "source": "tools/emerald-world/scenery/regions/15.0.mjs"
+    },
+    "tools/emerald-world/scenery/regions/15.1.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "ee3066e47be052bb87d530dc2a724b1cb0477fbcdbd9b66e44840bbeeb9884e2",
+      "source": "tools/emerald-world/scenery/regions/15.1.mjs"
+    },
+    "tools/emerald-world/scenery/regions/15.2.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "d4ce02007aaeb95da3297c55e3b13139429629ef9b689781f147a57f93bd1ec2",
+      "source": "tools/emerald-world/scenery/regions/15.2.mjs"
+    },
+    "tools/emerald-world/scenery/regions/16.0.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "e778e2425115ad56eece318c4c91445d4b4e9220697e286c854b0c6bb5c22079",
+      "source": "tools/emerald-world/scenery/regions/16.0.mjs"
+    },
+    "tools/emerald-world/scenery/regions/16.1.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "390b5849d5dfe1d9af53e8a472202fb2fc214fb5321c14d3c0b76a16f9296d55",
+      "source": "tools/emerald-world/scenery/regions/16.1.mjs"
+    },
+    "tools/emerald-world/scenery/regions/16.10.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "381331ad43c1a7e72ac30a9737f20eb14f45128661b75ea8f629e9fd2bad93fa",
+      "source": "tools/emerald-world/scenery/regions/16.10.mjs"
+    },
+    "tools/emerald-world/scenery/regions/16.11.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "9934b2d893d637e9f25577dda96abe5955c75c8712b1d356845026f18c28c224",
+      "source": "tools/emerald-world/scenery/regions/16.11.mjs"
+    },
+    "tools/emerald-world/scenery/regions/16.12.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "a860fd1f90239a9cf4ad33d0e0b9c4e80cb40307092dc264d93fc624dc76fd6d",
+      "source": "tools/emerald-world/scenery/regions/16.12.mjs"
+    },
+    "tools/emerald-world/scenery/regions/16.2.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "c66d1e0c98d939cf8f694ac245137356c4a4be067d93a76ba0bfe628becfe0bb",
+      "source": "tools/emerald-world/scenery/regions/16.2.mjs"
+    },
+    "tools/emerald-world/scenery/regions/16.3.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "81a2899dccac386f5d6d5a06d2eb8a1c7f0484e95b6feada8cd55bde9be347ff",
+      "source": "tools/emerald-world/scenery/regions/16.3.mjs"
+    },
+    "tools/emerald-world/scenery/regions/16.4.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "50c5942d71c464be4c6a07a6f760dd7a89697272e8610939d2340fb00be3b2e1",
+      "source": "tools/emerald-world/scenery/regions/16.4.mjs"
+    },
+    "tools/emerald-world/scenery/regions/16.5.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "cfd66d4a397e25f98e8aeee9a8d82e1ae5ba7497fb0c09fe0ffb59b1ade4db8b",
+      "source": "tools/emerald-world/scenery/regions/16.5.mjs"
+    },
+    "tools/emerald-world/scenery/regions/16.6.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "a68282f700296306881be7fee2fa40c6a6cfb8f2d9ccad549ef78cdd8475ae27",
+      "source": "tools/emerald-world/scenery/regions/16.6.mjs"
+    },
+    "tools/emerald-world/scenery/regions/16.7.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "89313d929256fc6a7eede86d46f67f92b06e3d1f010f53b627f50cc533971b7a",
+      "source": "tools/emerald-world/scenery/regions/16.7.mjs"
+    },
+    "tools/emerald-world/scenery/regions/16.8.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "46ad07201aaca9ccc4bcd5171d6095d2b79de6f559cf2b751a5251f4b702edec",
+      "source": "tools/emerald-world/scenery/regions/16.8.mjs"
+    },
+    "tools/emerald-world/scenery/regions/16.9.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "8de5a3ab77beea96e0ecd402ac4a6b59ad77ab3bffae5a2846555002795476cd",
+      "source": "tools/emerald-world/scenery/regions/16.9.mjs"
+    },
+    "tools/emerald-world/scenery/regions/17.0.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "85450012e29d62dd81938065bbeb52dba2a02650e88f8d4a8b878c98984d8d4e",
+      "source": "tools/emerald-world/scenery/regions/17.0.mjs"
+    },
+    "tools/emerald-world/scenery/regions/17.1.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "9cd2508247be2cf4fc1ec2acdffebe8cb196d093d069c041921a8831c39a63c2",
+      "source": "tools/emerald-world/scenery/regions/17.1.mjs"
+    },
+    "tools/emerald-world/scenery/regions/18.1.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "08481d401f8d54dc71738bf70300cff3eeb6b321f943c38b70f3ac4381969800",
+      "source": "tools/emerald-world/scenery/regions/18.1.mjs"
+    },
+    "tools/emerald-world/scenery/regions/19.0.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "cdc5ad61baa5a5769a45f017f22211b347cf8db1cd5033e60b73072e9bdd96fe",
+      "source": "tools/emerald-world/scenery/regions/19.0.mjs"
+    },
+    "tools/emerald-world/scenery/regions/19.1.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "93eae6288ee17a2c5c23bbbc88ebc8614984e7bbb11664e6d1fa9cb0f1a628c7",
+      "source": "tools/emerald-world/scenery/regions/19.1.mjs"
+    },
+    "tools/emerald-world/scenery/regions/2.0.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "abe630d8eadbc6f99b03ed886536ae3b29a261948f8bbdc357e0e0c0e866b49f",
+      "source": "tools/emerald-world/scenery/regions/2.0.mjs"
+    },
+    "tools/emerald-world/scenery/regions/2.1.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "5ae1d3197b2696d868d4981bd47dbcb6109ef9650a0da9975104cf1c13b891cd",
+      "source": "tools/emerald-world/scenery/regions/2.1.mjs"
+    },
+    "tools/emerald-world/scenery/regions/2.2.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "709f02ad4b51827162a63fe7f1c1a541bbbe96c4496ac30df2c7a86b85be00a2",
+      "source": "tools/emerald-world/scenery/regions/2.2.mjs"
+    },
+    "tools/emerald-world/scenery/regions/2.3.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "354e1afd5f2c048b74398d26e449a094945129d756ca9f7d1a0a286adf0281f9",
+      "source": "tools/emerald-world/scenery/regions/2.3.mjs"
+    },
+    "tools/emerald-world/scenery/regions/2.4.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "b922a4c576871ae0db244b7fa53dbe73168d91aa409fac42ec4f4b435b64e86d",
+      "source": "tools/emerald-world/scenery/regions/2.4.mjs"
+    },
+    "tools/emerald-world/scenery/regions/20.2.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "a64e5be65a63845eeb49603b0aca5a8d947a4e123ed2f84fe9699a265372db81",
+      "source": "tools/emerald-world/scenery/regions/20.2.mjs"
+    },
+    "tools/emerald-world/scenery/regions/22.0.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "fad59bc506654708cdd95742782bf8ee57488c405977e2cee29ebbb046981ace",
+      "source": "tools/emerald-world/scenery/regions/22.0.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.0.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "b85bd323f4659e2c0e979f9054591aebf30986255c5a8972ad928bcc2bedefe5",
+      "source": "tools/emerald-world/scenery/regions/24.0.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.1.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "64b70dd1f6d1a8a2c0a7652c702e3cbf5fb2581da008656291fc312928aa9c11",
+      "source": "tools/emerald-world/scenery/regions/24.1.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.10.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "048e6b788d31a91e1dcc11e5a18b12304f49f12bf47e73e782d6dbb8b573b014",
+      "source": "tools/emerald-world/scenery/regions/24.10.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.107.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "d3fdf34ffca485eb7c0d4d3d6af619666fa6b3757eb6ab892ff0920e47d0605d",
+      "source": "tools/emerald-world/scenery/regions/24.107.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.11.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "45e6763b75fa86709f52e3389b4707a514055216be37376c48d999bb6d48dafd",
+      "source": "tools/emerald-world/scenery/regions/24.11.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.12.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "1aca1f3ecfe5279aa5cfb281ba755afca0ca81b9089eba86f5d26eafb753a77e",
+      "source": "tools/emerald-world/scenery/regions/24.12.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.13.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "a5849646e6e8ee507ebe5421fcf934d6dfcbf8802d97387bbce18a724bc404c7",
+      "source": "tools/emerald-world/scenery/regions/24.13.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.14.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "3940ec8fdad628d463216df6cf29c7863cefe9555089e3d9e821ca095562bf91",
+      "source": "tools/emerald-world/scenery/regions/24.14.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.15.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "c3a2b1aa3d20e395ab27ba31ce63714046d015fdb65604704b0f48a807a1230a",
+      "source": "tools/emerald-world/scenery/regions/24.15.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.2.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "1fc02847937dfe1db4f04417e7e5baad1578f2ce1dbbabbb34313eb6f48fab95",
+      "source": "tools/emerald-world/scenery/regions/24.2.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.21.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "e0e10194516c389a7e6d84d21b1fa724863b1a3e65cb15af5163605d79e9458b",
+      "source": "tools/emerald-world/scenery/regions/24.21.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.22.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "316e34e7957b9b0e20cd668b3568f046ce1750bb202db98967d90e24c2e580c5",
+      "source": "tools/emerald-world/scenery/regions/24.22.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.23.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "88ea3c79a27631ccd49d7b0f323a16e567e537ea3975bb74ea87a7d87ba147e7",
+      "source": "tools/emerald-world/scenery/regions/24.23.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.24.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "85737ad4474964cfe53fe90a50f42221bafa68e19e76ecbb680666908bfe87bf",
+      "source": "tools/emerald-world/scenery/regions/24.24.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.25.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "00eeaa7c5837470e479056b3492019ba9eabe84f41f12d53b8fc06a69d54ef82",
+      "source": "tools/emerald-world/scenery/regions/24.25.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.26.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "994af88b1fa733555fbcdf0286d7e8197ed2857f27cfd1a4828139e82913004b",
+      "source": "tools/emerald-world/scenery/regions/24.26.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.27.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "60446baa0f384005622d9545d303d53e67a275cc5274a9ed143d4cf8e60054e7",
+      "source": "tools/emerald-world/scenery/regions/24.27.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.28.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "354bc820da4afc090c8bfff0831b24b23dd3f3e5aa1573889a735e953384658d",
+      "source": "tools/emerald-world/scenery/regions/24.28.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.29.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "84aab74f6220e299eaefe5e2ec8aabfabe6becedb942f207820ddb845801d150",
+      "source": "tools/emerald-world/scenery/regions/24.29.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.3.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "42d46acce01d5e0649cef652fc26310e9aaee4ab0e28c92abdaafb18034dc340",
+      "source": "tools/emerald-world/scenery/regions/24.3.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.30.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "8cd1d0ff1d52eaba08ea7945bd97ca77f3a9185293e862b0ecb29aabe7ce04c0",
+      "source": "tools/emerald-world/scenery/regions/24.30.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.31.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "bca600d0a0fc4a16ddb84b627cedec54ca6c1e257f8ec5023c118ae6258eb5c1",
+      "source": "tools/emerald-world/scenery/regions/24.31.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.32.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "4c3691fc8418d1b6f6a4c3e781b219eee7f59b3786e23a4006c1a2a3f1a33d0d",
+      "source": "tools/emerald-world/scenery/regions/24.32.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.33.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "71795b78f2296757f83cee4b68b66381a6e8d3c213e1b59faf4c06f861e8f7f3",
+      "source": "tools/emerald-world/scenery/regions/24.33.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.34.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "9b8cb26efd904363f2838bc49204da7e919e96156d6445aa327940381e5bb7c3",
+      "source": "tools/emerald-world/scenery/regions/24.34.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.35.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "491d585f36dccd88e0cf5b38983e56f1e784cfca9038b0e614eb275a51872b63",
+      "source": "tools/emerald-world/scenery/regions/24.35.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.36.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "ca6720211c9bb8cf1e2fcf3df1fdd524c35ae617dca75925814d0e0a8af984d3",
+      "source": "tools/emerald-world/scenery/regions/24.36.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.37.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "2957e615e4755136098a303c0bb0f1b85bedd27021073e4eb9a351ed7e867810",
+      "source": "tools/emerald-world/scenery/regions/24.37.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.38.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "40a5902a5ec741150c8f1e29ae727ff8a5e66da8a2e0b720d09da6a3d620884c",
+      "source": "tools/emerald-world/scenery/regions/24.38.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.4.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "8c817ae3407c1af0c48762641e77c3d676c609d7dd1c59253bbd6e638ebab873",
+      "source": "tools/emerald-world/scenery/regions/24.4.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.42.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "ee2e5d973c9a351c4095c7b7e974a07052e7095ad196171741d96b51320756cb",
+      "source": "tools/emerald-world/scenery/regions/24.42.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.43.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "2f390cd84327be98421b0be672b0f78571181f9cd416fd1394dfdfb61c37fc17",
+      "source": "tools/emerald-world/scenery/regions/24.43.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.44.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "02c416c94daa12a1fafeea2a7f17e7deb5e8a4ca85eed8e93e329ef0625736df",
+      "source": "tools/emerald-world/scenery/regions/24.44.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.45.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "488789f5bde53ef5b2f27eb943d6bb44fb4e2a739c718ffcc7e7b49eff74b95d",
+      "source": "tools/emerald-world/scenery/regions/24.45.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.5.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "eebc8d0670e43e25652d1de4ac02b229955af56c44f7219ff2eca506d4abbeb9",
+      "source": "tools/emerald-world/scenery/regions/24.5.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.7.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "5d0e3f090e5d139f80f56d59ec1087041a0aadb964c61416406c8d45bab1d46e",
+      "source": "tools/emerald-world/scenery/regions/24.7.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.77.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "ee50e817be8d48d9946486b99b32b02a8e55290e9f96ed09337cbe3396cee8b4",
+      "source": "tools/emerald-world/scenery/regions/24.77.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.78.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "bba16fddd02be62cc9adc357a5904f6ca40a0d1bceb5edc3696870e8ccd7e468",
+      "source": "tools/emerald-world/scenery/regions/24.78.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.79.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "9f2ee2ce43fab69e1f6a7be10ac2b23f7299d5e0ed7ced6510751888bc367ecd",
+      "source": "tools/emerald-world/scenery/regions/24.79.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.8.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "46bf2f2c01410782b8594189db952c990f4d2af92553e72ccb3a2799e3ce1029",
+      "source": "tools/emerald-world/scenery/regions/24.8.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.80.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "916e86bdf2b6a5f80f36f4b17b3175b9748f1ebbe469dada4ccf685c71521323",
+      "source": "tools/emerald-world/scenery/regions/24.80.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.81.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "7c377f0612c995d53d3f20810ace72cafe716bdce34891d2f3122b943babe7d4",
+      "source": "tools/emerald-world/scenery/regions/24.81.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.82.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "78446e140c5483769f62e5f3192f910cec9568cc1ed2358c9f5f2034cf279491",
+      "source": "tools/emerald-world/scenery/regions/24.82.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.84.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "ec31bed128683a2e2a6b2d4cce3a1dbd6b38dade35a91f72f3d9265bbb49f33a",
+      "source": "tools/emerald-world/scenery/regions/24.84.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.85.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "b335db8e13f1ee74d41c0179fd639523ed3b05daac3c3b07b77ef391d72c96bc",
+      "source": "tools/emerald-world/scenery/regions/24.85.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.86.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "ca03a9c5445c71a5c16b81d59c738a8bc4937f2ff52153f7c570820df0d5704b",
+      "source": "tools/emerald-world/scenery/regions/24.86.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.87.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "abe44aa90f9fb844ca1bb2e0e404fee2c87b0f016ecb527ad025159c3afce9e6",
+      "source": "tools/emerald-world/scenery/regions/24.87.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.88.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "ee94522d3f07f76b98c67141360872a9d2eea2918b5ab38c04585cf2838348ce",
+      "source": "tools/emerald-world/scenery/regions/24.88.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.89.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "cd09e0a77f50eab2e5f55a596b7775ed321e715c80dc4343b35d321eb2ff4659",
+      "source": "tools/emerald-world/scenery/regions/24.89.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.9.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "6201e6862ca84f6792a84af0afde61711cc50bf493927599bcb146125ea9ff5f",
+      "source": "tools/emerald-world/scenery/regions/24.9.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.90.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "3a1a015b1b00ae5c07283f088b3dcf70c2e07f05ea2d2d17c64df8f34a95836a",
+      "source": "tools/emerald-world/scenery/regions/24.90.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.91.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "c3c9daada002c555e6b3061831e11526fcb3a25fc27102e37d91513e99618e1b",
+      "source": "tools/emerald-world/scenery/regions/24.91.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.92.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "be2ba7e23f0cea49ca9752392c924f6ef8d74f324991b95744df8c7af6479f06",
+      "source": "tools/emerald-world/scenery/regions/24.92.mjs"
+    },
+    "tools/emerald-world/scenery/regions/24.93.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "7fec4b61294c8bff1ec5ecd7a8b43945146cdef13ac2b1fad8dc25b3dc336e9c",
+      "source": "tools/emerald-world/scenery/regions/24.93.mjs"
+    },
+    "tools/emerald-world/scenery/regions/25.40.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "150a737e7104122fc2ed9a9b49d11114faabe71dfdb4fc0e7841a99594b92c8c",
+      "source": "tools/emerald-world/scenery/regions/25.40.mjs"
+    },
+    "tools/emerald-world/scenery/regions/26.10.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "71f5beadb5b10bf15365e94eb213f27e8c1c64c83452041e8a40c76496b14dc2",
+      "source": "tools/emerald-world/scenery/regions/26.10.mjs"
+    },
+    "tools/emerald-world/scenery/regions/26.56.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "0a1cbb92602ae4b1889330370a12eba6e1edddf30c82d6877071da69f04d080f",
+      "source": "tools/emerald-world/scenery/regions/26.56.mjs"
+    },
+    "tools/emerald-world/scenery/regions/26.57.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "32c026b7db5f36a5ce0966f27c71106f669528ce9f168f7fd59127bd9dcc3e9f",
+      "source": "tools/emerald-world/scenery/regions/26.57.mjs"
+    },
+    "tools/emerald-world/scenery/regions/26.9.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "55d2a81af01407cc7115fb8d2d4504ff465d45620a9a817814ec4bd616cef7d0",
+      "source": "tools/emerald-world/scenery/regions/26.9.mjs"
+    },
+    "tools/emerald-world/scenery/regions/3.1.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "0896169e17f5ec6039078317e55940c3b195d46dec4629215c795109ce91278f",
+      "source": "tools/emerald-world/scenery/regions/3.1.mjs"
+    },
+    "tools/emerald-world/scenery/regions/3.3.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "eb896bd8e1a694fb324174a614745bbcdf749de1173a112abda1622ad0891e61",
+      "source": "tools/emerald-world/scenery/regions/3.3.mjs"
+    },
+    "tools/emerald-world/scenery/regions/32.0.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "2e686e2b885bafd14384c91a64fedd36f0fcdcc714fe7080cef1c8c31d751a9d",
+      "source": "tools/emerald-world/scenery/regions/32.0.mjs"
+    },
+    "tools/emerald-world/scenery/regions/32.1.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "56d10ac0fbba1367152c1cd6cd899400762f3e702c6f3bceebc62baedb629a7d",
+      "source": "tools/emerald-world/scenery/regions/32.1.mjs"
+    },
+    "tools/emerald-world/scenery/regions/32.2.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "710ac872d1d0ba062a7154ee0fc9ffc4daaed2046e95f075ecd6c34870209c41",
+      "source": "tools/emerald-world/scenery/regions/32.2.mjs"
+    },
+    "tools/emerald-world/scenery/regions/4.1.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "a85131ab853e0190356a8ce9a04876b01ff34cfd60c36f752c05fc40537c9c00",
+      "source": "tools/emerald-world/scenery/regions/4.1.mjs"
+    },
+    "tools/emerald-world/scenery/regions/4.2.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "6534c5f659d5b1405639d560620ac3b51d333e46f20364b251cdce316d538ba4",
+      "source": "tools/emerald-world/scenery/regions/4.2.mjs"
+    },
+    "tools/emerald-world/scenery/regions/4.5.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "13ef61d657bf3cb28546cffb593a01874d5c6a4d0e0ded3652fb14e57b6b2b28",
+      "source": "tools/emerald-world/scenery/regions/4.5.mjs"
+    },
+    "tools/emerald-world/scenery/regions/5.4.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "f3d585ad5e93a4ec490236dc8f3d2a6e7e5345b5d29047eda73fbf92e55c9bcb",
+      "source": "tools/emerald-world/scenery/regions/5.4.mjs"
+    },
+    "tools/emerald-world/scenery/regions/5.6.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "0c3a8410b5a3c518e9e448e70d04cf33c97d81abc800f930c04163fa8fa86aa4",
+      "source": "tools/emerald-world/scenery/regions/5.6.mjs"
+    },
+    "tools/emerald-world/scenery/regions/5.7.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "ef6069f1e565dd03698a9c9c38ca2ad9f0dce0b34fbbc8eba1c940c38b654807",
+      "source": "tools/emerald-world/scenery/regions/5.7.mjs"
+    },
+    "tools/emerald-world/scenery/regions/6.4.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "c1782e77b476a7b668fd36a855345e8c8d723a1f54c263b8ddf9077b46b5890f",
+      "source": "tools/emerald-world/scenery/regions/6.4.mjs"
+    },
+    "tools/emerald-world/scenery/regions/6.6.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "ceef30cde792ae5418d43d4e8959f04cfe4b08c187c3d350e04b9a5c05f597ab",
+      "source": "tools/emerald-world/scenery/regions/6.6.mjs"
+    },
+    "tools/emerald-world/scenery/regions/8.0.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "9d32051dc6091fc60992e12ed77262ff6a0a5d970c368b41d556cc8271f0f893",
+      "source": "tools/emerald-world/scenery/regions/8.0.mjs"
+    },
+    "tools/emerald-world/scenery/regions/8.1.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "a1e7715f19f554327eb4252e458de55c6e63a96a8f51b2638c1a48230c649c91",
+      "source": "tools/emerald-world/scenery/regions/8.1.mjs"
+    },
+    "tools/emerald-world/scenery/regions/8.2.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "71de2fffb93f296ec0d59097dde196c8974e4f10d0437166463fd6d5e2e1a197",
+      "source": "tools/emerald-world/scenery/regions/8.2.mjs"
+    },
+    "tools/emerald-world/scenery/regions/8.3.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "47aa8499fd45fad1e4104d1cf4e64a2db551f991390af1050023a3c05b29f8ff",
+      "source": "tools/emerald-world/scenery/regions/8.3.mjs"
+    },
+    "tools/emerald-world/scenery/regions/8.4.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "cd6949a6abe4e92aa324e5b726501b97abe82f803469374a7340efb581b039bb",
+      "source": "tools/emerald-world/scenery/regions/8.4.mjs"
+    },
+    "tools/emerald-world/scenery/regions/8.5.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "affb2ea3e16ca4c79b50384b1b7f1dcaf4b62388324007cbf6c8e679df85fc13",
+      "source": "tools/emerald-world/scenery/regions/8.5.mjs"
+    },
+    "tools/emerald-world/scenery/regions/8.6.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "9eeaa38ce08b62f9b4b5703ae2b09dcfd5ec5114283a9ec9e50e58b11039ad31",
+      "source": "tools/emerald-world/scenery/regions/8.6.mjs"
+    },
+    "tools/emerald-world/scenery/regions/9.0.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "85ca4b65aa0d641de125ab6da110b6d0a658957fec6287bc7344ea3185ad6bed",
+      "source": "tools/emerald-world/scenery/regions/9.0.mjs"
+    },
+    "tools/emerald-world/scenery/regions/9.11.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "65e533bc0a49354883871ec8d1bfd35f805e7fcbdf94a1e36f7950924fba44bd",
+      "source": "tools/emerald-world/scenery/regions/9.11.mjs"
+    },
+    "tools/emerald-world/scenery/regions/9.7.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "0ef8f86e972414757184e47e89ed70dde074c77489d48be0f726dec0eec51e90",
+      "source": "tools/emerald-world/scenery/regions/9.7.mjs"
+    },
+    "tools/emerald-world/scenery/regions/9.8.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "b88f303c1456f0f9cbb6a0f147f52c82c8a6073640fcfd7fb5d72bbbab98d95b",
+      "source": "tools/emerald-world/scenery/regions/9.8.mjs"
+    },
+    "tools/emerald-world/scenery/regions/9.9.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "414ff72900a92b0dfc7396077e46173bcdcc1df56bbc56227b594179c4084d9a",
+      "source": "tools/emerald-world/scenery/regions/9.9.mjs"
+    },
+    "tools/emerald-world/scenery/regions/center.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "a20951755a932ee3963c0274ff069bda8b20ff9bd9b4b1fab10b133060ef6be5",
+      "source": "tools/emerald-world/scenery/regions/center.mjs"
+    },
+    "tools/emerald-world/scenery/regions/devon.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "19160398506684fb1930e9f51d03b251b50b3060f4f4db8a60e2a0c74a61ae12",
+      "source": "tools/emerald-world/scenery/regions/devon.mjs"
+    },
+    "tools/emerald-world/scenery/regions/home.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "73a9adc9ec2f1c99d52d3d82d1642be5cd64735145ec57ad79bc8bb7a0ac69fe",
+      "source": "tools/emerald-world/scenery/regions/home.mjs"
+    },
+    "tools/emerald-world/scenery/regions/leagueKit.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "95c6e7367cf4791e26d69c3e34a29d6a13ba457f8de11d811732eb4abf3ff594",
+      "source": "tools/emerald-world/scenery/regions/leagueKit.mjs"
+    },
+    "tools/emerald-world/scenery/regions/mart.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "83ef505d9228e6a03484d551aefe2a5716477d8295507e43cc1b832a4b76384a",
+      "source": "tools/emerald-world/scenery/regions/mart.mjs"
+    },
+    "tools/emerald-world/scenery/regions/meteorChambers.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "e7138b289cd79df69d6a8509020732884cf854763a8783de84d45ac93649bd92",
+      "source": "tools/emerald-world/scenery/regions/meteorChambers.mjs"
+    },
+    "tools/emerald-world/scenery/regions/southern.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "ee3cff263efb83ad986558bb58a46027b5a9895b0f50fa9a46f0692f164c81fa",
+      "source": "tools/emerald-world/scenery/regions/southern.mjs"
+    },
+    "tools/emerald-world/scenery/regions/upstairs.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "42aa0fccadb268705929858f6f3a3077649c9eb79f9e46d61fd672f59929764c",
+      "source": "tools/emerald-world/scenery/regions/upstairs.mjs"
+    },
+    "tools/emerald-world/scenery/shoreline.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "b6f1bb2b19df846751fa8ee696fbee3e05b33c08a273769ba89c647fa92f531b",
+      "source": "tools/emerald-world/scenery/shoreline.mjs"
+    },
+    "tools/emerald-world/scenery/skyway.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "b2d31fa7e2544074da62615381f3c1eef4322d9a2c7ad94baf28121c0bc58c2b",
+      "source": "tools/emerald-world/scenery/skyway.mjs"
+    },
+    "tools/emerald-world/scenery/town/bake.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "718bf096cd5b45b1cf38d47b3b14d1c176ddcf51d9e46db4772ebfea67108d8b",
+      "source": "tools/emerald-world/scenery/town/bake.mjs"
+    },
+    "tools/emerald-world/scenery/town/compile.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "1f1e8b627ee39b0cdb9741e893ba90b449c3ae7ade2f5ad05d16d64d20c8d807",
+      "source": "tools/emerald-world/scenery/town/compile.mjs"
+    },
+    "tools/emerald-world/scenery/town/cottage.js": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "3f8c527820e06e4e00886e0d553c6bc12c4a5bd293165a0314c246dea007cc3a",
+      "source": "tools/emerald-world/scenery/town/cottage.js"
+    },
+    "tools/emerald-world/scenery/town/littleroot.js": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "0978701217dcd6d8d100bd264cdd8f09f26875a119655845114b0295b9cd8404",
+      "source": "tools/emerald-world/scenery/town/littleroot.js"
+    },
+    "tools/emerald-world/scenery/town/scene.js": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "2198fec30714578dc8feef4165aea3f348585ff588796ba9c4e81619d78b67c1",
+      "source": "tools/emerald-world/scenery/town/scene.js"
+    },
+    "tools/emerald-world/scenery/town/sheets.js": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "90e6041b23f07c3e66f2f32f9db53d5fa646cf77e2b049aff1a236fce580f777",
+      "source": "tools/emerald-world/scenery/town/sheets.js"
+    },
+    "tools/emerald-world/scenery/town/sunlight.cpp": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "05bbc6c770a4080e72b1acb0fd21d58c6318071fc7c3d00103dd559b1c4d300a",
+      "source": "tools/emerald-world/scenery/town/sunlight.cpp"
+    },
+    "tools/emerald-world/scenery/town/valley.js": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "e490dd4081d973ea169463d95c5abc362ee9c325444da729558596d4ccb289c1",
+      "source": "tools/emerald-world/scenery/town/valley.js"
+    },
+    "tools/emerald-world/test.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "bdfbfcb41eb351e23309f92dd50a2b364f0c6629ff0a0521d9b461a721903514",
+      "source": "tools/emerald-world/test.mjs"
+    },
+    "tools/emerald-world/validate.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "7a175af2565bee05d7693400ee9adfd302fff579a4a3cb9b95cfcd62bc2ec553",
+      "source": "tools/emerald-world/validate.mjs"
+    },
+    "tools/emerald-world/verify.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "511c989491d98a7209192e5d23b6500cd111b928f20544b691b92f47d84ad717",
+      "source": "tools/emerald-world/verify.mjs"
+    },
+    "tools/emerald-world/visibility.hpp": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "320104f89456cf9458736e47715eb2ad126ba3bc3dc0b4b6dd0f8f17f4458ee5",
+      "source": "tools/emerald-world/visibility.hpp"
+    },
+    "tools/emerald-world/world/livekit/native.mjs": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "303541cc6d5d2c01ba4f8f5c2ed54821f7ca6ec097637dff4c56a05946b6e029",
+      "source": "tools/emerald-world/world/livekit/native.mjs"
+    },
+    "tools/release_ipa.py": {
+      "license": "MIT",
+      "sha256": "c65200476c2a235e650d84749a61742ee74f3e054411a75a2f5fbd052049d52d",
+      "source": "tools/release_ipa.py"
+    },
+    "website/.gitignore": {
+      "license": "MIT",
+      "sha256": "4dbcd6497a1289b43a67d7ee7a7f59c95ffee584cc2f93f85173244703481918",
+      "source": "website/.gitignore"
+    },
+    "website/README.md": {
+      "license": "MIT",
+      "sha256": "7e48f1cb461baf7a6a4f9bedf475ee25c70b77a1a027df6bed47d93b9fa676d1",
+      "source": "website/README.md"
+    },
+    "website/build.mjs": {
+      "license": "MIT",
+      "sha256": "42125d62fd538af3f6b1886f3600a481e098962dfc7da5d0e8e77483e9a4220b",
+      "source": "website/build.mjs"
+    },
+    "website/latest.test.mjs": {
+      "license": "MIT",
+      "sha256": "b8064ac0805baa150c7348a472cedabeb35aef68e500bae43d94049fd5cae247",
+      "source": "website/latest.test.mjs"
+    },
+    "website/package-lock.json": {
+      "license": "MIT",
+      "sha256": "c88b208e63c8e88f9389297121557f056be684138285af76518a1f08814618aa",
+      "source": "website/package-lock.json"
+    },
+    "website/package.json": {
+      "license": "MIT",
+      "sha256": "89e4a085877901bd590e56fb43d1643fdd94524e55de886643ea977791703e93",
+      "source": "website/package.json"
+    },
+    "website/public/controls.js": {
+      "license": "MIT",
+      "sha256": "393f0da0ff91812354d865e697b883a0390eb4139fdfb42fc0acd05d823c4595",
+      "source": "website/public/controls.js"
+    },
+    "website/public/device.js": {
+      "license": "MIT",
+      "sha256": "18201de5129f821d24fa8cc2e0b5e45594409d41120ce4bff049118c78d584c8",
+      "source": "website/public/device.js"
+    },
+    "website/public/drivers.png": {
+      "license": "LicenseRef-UI-Screenshot",
+      "sha256": "af1b3c21e7e6d7803cc438aeb2ba8641b71dd09c0abc3a27efbc7b53afcacac5",
+      "source": "website/public/drivers.png"
+    },
+    "website/public/github.png": {
+      "license": "LicenseRef-UI-Screenshot",
+      "sha256": "e3914889db1580587dfd27e3abd5675cac27f46069116e6c273e7088c81b1930",
+      "source": "website/public/github.png"
+    },
+    "website/public/index.html": {
+      "license": "MIT",
+      "sha256": "f23bbc979cd025d4956d61abe4ce7edf8c8b830b03fc8cc5181cbd652e26371a",
+      "source": "website/public/index.html"
+    },
+    "website/public/install.css": {
+      "license": "MIT",
+      "sha256": "efbd331400b620f4f9632f33f61d8f57132a49ddef4bc505ba356e80134b3924",
+      "source": "website/public/install.css"
+    },
+    "website/public/install.html": {
+      "license": "MIT",
+      "sha256": "b5d745a251587ecbf2c0d1b9f0110c34167122900295ebd6a9bafa0a8e63ae5e",
+      "source": "website/public/install.html"
+    },
+    "website/public/install.js": {
+      "license": "MIT",
+      "sha256": "f41cd8b627f75e6cdeb357a91feaa015ca22d0be3867e7b4ef43d27ec325807b",
+      "source": "website/public/install.js"
+    },
+    "website/public/latest.mjs": {
+      "license": "MIT",
+      "sha256": "d48224913b10291304336ddfd4148eac0e3d8eea39ae01f3fe02ace621f119c4",
+      "source": "website/public/latest.mjs"
+    },
+    "website/public/library.jpg": {
+      "license": "LicenseRef-UI-Screenshot",
+      "sha256": "9923b28799fb4c773073ee00cb90aa6e93d214df55e30cb56e14bfdb4dd794d6",
+      "source": "website/public/library.jpg"
+    },
+    "website/public/sideload.png": {
+      "license": "LicenseRef-UI-Screenshot",
+      "sha256": "0490b3bccec72a158eb7196f907dc6f32ab64bcf1ce7cc065f0c2a84eed8bd27",
+      "source": "website/public/sideload.png"
+    },
+    "website/public/sky.js": {
+      "license": "MIT",
+      "sha256": "eaa55bd67120273f79649885ba45fe04f50ac4f408646626d7e97429935cf7c6",
+      "source": "website/public/sky.js"
+    },
+    "website/public/style.css": {
+      "license": "MIT",
+      "sha256": "de0e8f4f87c16a885ae52ee29a77f4c7cd00b317aa7362d3e513fdbd7ac099be",
+      "source": "website/public/style.css"
+    },
+    "website/public/windows.png": {
+      "license": "LicenseRef-UI-Screenshot",
+      "sha256": "9d3b3f122439a01b4963ce1760be54c72df9e79df6d85e054380da5ccfe70fee",
+      "source": "website/public/windows.png"
+    },
+    "website/wrangler.jsonc": {
+      "license": "MIT",
+      "sha256": "5635d83646186cb35ac64524324b1a14e75351ad2cfcdd638fca351d7191a9d4",
+      "source": "website/wrangler.jsonc"
     }
   },
   "inventory": {

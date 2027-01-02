@@ -55,12 +55,18 @@ private struct AppSettings: View {
               Label("Get Update", systemImage: "arrow.up.right.square")
             }
             DisclosureGroup("Update instructions") {
-              Text(
-                "Open the release on your Mac and unzip its source. Run ./setup, then open the project in Xcode."
-              )
-              Text(
-                "Keep the app installed. Choose the same team and bundle identifier, then run it on this iPhone to keep your games and saves."
-              )
+              if updates.channel == .ipa {
+                Text(
+                  "Download the new IPA on your computer. Keep the app installed and sideload over it with the same Apple Account and bundle identifier to keep your games and saves."
+                )
+              } else {
+                Text(
+                  "Open the release on your Mac and unzip its source. Run ./setup, then open the project in Xcode."
+                )
+                Text(
+                  "Keep the app installed. Choose the same team and bundle identifier, then run it on this iPhone to keep your games and saves."
+                )
+              }
             }
             if updates.badge {
               Button("Remind Me Later") {

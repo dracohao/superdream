@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#130e29" />
+  <title>Install superdream on iPhone</title>
+  <link rel="icon" href="/icon.png" />
+  <link rel="stylesheet" href="/install.css" />
+  <div class="scene">
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <header>
+      <a href="/" aria-label="superdream home">← Home</a
+      ><a href="#help">Get help ↓</a>
+    </header>
+    <div class="hero">
+      <div class="lead">
+        <a href="/" aria-label="superdream"
+          ><canvas id="title" aria-hidden="true"></canvas
+        ></a>
+        <h1>Install on iPhone</h1>
+        <p class="intro">
+          iOS 18+ · Windows or Mac · USB cable<br />Free Apple Account. No
+          jailbreak required.
+        </p>
+        <div id="release" aria-live="polite">Checking for the latest IPA…</div>
+        <div id="phone" hidden>
+          Install from your computer.
+          <button id="copyLink">Copy guide link</button>
+        </div>
+      </div>
+      <div id="stage" aria-hidden="true"><img src="/library.jpg" alt="" /></div>
+    </div>
+  </div>
+  <main>
+    <nav aria-label="Installation method">
+      <a href="#windows">Windows</a><a href="#mac">Mac</a>
+    </nav>
+    <a class="alternative" href="#xcode">Build with Xcode instead ↗</a>
+    <noscript
+      ><p>
+        <a href="https://github.com/achimala/superdream/releases"
+          >Check GitHub Releases</a
+        >
+        for an IPA or
+        <a href="https://github.com/achimala/superdream#install-on-your-iphone"
+          >build from source</a
+        >.
+      </p></noscript
+    >
+    <div id="side">
+      <section class="windows">
+        <div>
+          <h2>Install Sideloadly</h2>
+          <p>
+            On your PC, choose <strong>Windows</strong> on the
+            <a href="https://sideloadly.io/" target="_blank" rel="noopener"
+              >official Sideloadly site ↗</a
+            >. Most PCs use 64-bit.
+          </p>
+          <p>
+            Follow the “Before you install” prompt. Sideloadly requires the web
+            versions of <strong>iTunes</strong> and <strong>iCloud</strong>. If
+            you use the Microsoft Store versions, make sure your files are
+            synced and backed up before switching.
+          </p>
+          <p>Install both, then download and open Sideloadly.</p>
+        </div>
+        <figure>
+          <a href="/drivers.png" target="_blank"
+            ><img
+              src="/drivers.png"
+              alt="Sideloadly’s Windows prompt with Web iTunes and Web iCloud above the download button"
+          /></a>
+          <figcaption>Choose both Apple downloads first.</figcaption>
+        </figure>
+      </section>
+      <section class="mac">
+        <div>
+          <h2>Install Sideloadly</h2>
+          <p>
+            Choose <strong>macOS</strong> on the
+            <a href="https://sideloadly.io/" target="_blank" rel="noopener"
+              >official Sideloadly site ↗</a
+            >. Open the downloaded .dmg, drag Sideloadly to Applications and
+            open it there.
+          </p>
+          <details>
+            <summary>Mac won’t open Sideloadly?</summary>
+            <p>
+              If macOS can’t verify the developer, confirm where the installer
+              came from. Only if you trust it, open
+              <strong>System Settings → Privacy &amp; Security</strong> and look
+              for <strong>Open Anyway</strong> under Security. This appears
+              after a launch attempt. Stop if macOS reports malware or damage.
+              <a href="https://support.apple.com/102445">Apple’s guidance ↗</a>
+            </p>
+          </details>
+        </div>
+      </section>
+      <section>
+        <div>
+          <h2>Install superdream</h2>
+          <ol>
+            <li>
+              Unlock your iPhone, connect it by USB and tap
+              <strong>Trust</strong> if asked. Select your phone under
+              <strong>iDevice</strong>.
+            </li>
+            <li>
+              Drag <strong id="filename">the superdream .ipa</strong> from
+              Downloads onto the IPA icon on the left.
+            </li>
+            <li>
+              Enter your Apple Account in Sideloadly and click
+              <strong>Start</strong>. Complete any sign-in prompts and wait for
+              <strong>Done</strong>.
+            </li>
+          </ol>
+          <details>
+            <summary>No verification code?</summary>
+            <p>
+              Check trusted Apple devices for a sign-in alert. If you initiated
+              it and recognize the request, tap <strong>Allow</strong>. If
+              offered, use <strong>Didn’t Get a Code?</strong> for a text or
+              call. Check Unknown Senders in Messages.
+              <a href="https://support.apple.com/102606"
+                >Apple’s verification help ↗</a
+              >
+            </p>
+            <p>
+              Never send anyone your password or verification code. This site
+              never asks for either.
+            </p>
+          </details>
+          <details>
+            <summary>Phone missing from iDevice?</summary>
+            <p>
+              Unlock it and try another USB data cable. Confirm the phone
+              appears in <span class="mac">Finder</span
+              ><span class="windows">iTunes</span>, accept the trust prompt,
+              then reopen Sideloadly.
+            </p>
+          </details>
+        </div>
+        <figure>
+          <a id="screen" href="/sideload.png" target="_blank"
+            ><img
+              src="/sideload.png"
+              alt="Sideloadly with the IPA drop area on the left, device and Apple Account fields on the right and Start below"
+          /></a>
+          <figcaption>
+            Example from <a href="https://sideloadly.io/">Sideloadly</a>. Your
+            version and filename will differ.
+          </figcaption>
+        </figure>
+      </section>
+    </div>
+    <div id="source" hidden>
+      <p class="method">
+        Build from source on an Apple silicon Mac. This route works without
+        Sideloadly or an IPA.
+      </p>
+      <section>
+        <div>
+          <h2>Get the project</h2>
+          <p>
+            Install <strong>Xcode 27.2</strong> and open it once. In Xcode →
+            Settings → Components, install the Metal Toolchain. You’ll also need
+            Python 3.9+, CMake and XcodeGen.
+          </p>
+          <a
+            class="action"
+            href="https://github.com/achimala/superdream/archive/refs/heads/main.zip"
+            >Download source ZIP ↓</a
+          >
+          <p>
+            Double-click the ZIP in Downloads. Open the extracted folder and
+            find <strong>setup</strong> next to <strong>ios</strong>.
+          </p>
+          <details>
+            <summary>Missing CMake or XcodeGen?</summary>
+            <p>
+              If you use <a href="https://brew.sh/">Homebrew</a>, open Terminal
+              and run <code>brew install cmake xcodegen</code>.
+            </p>
+          </details>
+        </div>
+        <figure>
+          <a href="/github.png" target="_blank"
+            ><img
+              src="/github.png"
+              alt="GitHub Code menu showing Download ZIP at the bottom"
+          /></a>
+          <figcaption>On GitHub, choose Code → Download ZIP.</figcaption>
+        </figure>
+      </section>
+      <section>
+        <div>
+          <h2>Open the project in Xcode</h2>
+          <p>
+            Open Terminal, type <code>cd</code> followed by a space, drag the
+            extracted folder into Terminal and press Return. Paste this command
+            and press Return again.
+          </p>
+          <div class="command">
+            <code id="setup"
+              >./setup &amp;&amp; open ios/superdream.xcodeproj</code
+            ><button id="copy">Copy</button>
+          </div>
+          <p>
+            Keep Terminal open. The first build downloads dependencies and may
+            take several minutes. Xcode opens when setup finishes.
+            <a
+              href="https://github.com/achimala/superdream/blob/main/ios/Console/DISTRIBUTION.md#check-the-tools"
+              >Troubleshoot setup ↗</a
+            >
+          </p>
+        </div>
+      </section>
+      <section>
+        <div>
+          <h2>Sign and run</h2>
+          <ol>
+            <li>
+              Connect your unlocked iPhone by USB. Tap <strong>Trust</strong> if
+              asked.
+            </li>
+            <li>
+              In Xcode → Settings → Accounts, add your Apple Account. Select the
+              blue project on the left, then
+              <strong>Targets → superdream → Signing &amp; Capabilities</strong
+              >.
+            </li>
+            <li>
+              Choose your team and a unique Bundle Identifier, such as
+              <code>com.yourname.superdream</code>. Replace “yourname” and keep
+              this ID for updates.
+            </li>
+            <li>
+              Choose the <strong>superdream</strong> scheme and your iPhone at
+              the top. Press <strong>▶ Run</strong>.
+            </li>
+          </ol>
+        </div>
+      </section>
+    </div>
+    <section>
+      <div>
+        <h2>Open superdream</h2>
+        <p>
+          Tap the purple icon on your iPhone. When you see
+          <strong>Choose game</strong>, you’re ready.
+        </p>
+        <details>
+          <summary>Developer Mode required?</summary>
+          <p>
+            After attempting the install, go to
+            <strong>Settings → Privacy &amp; Security → Developer Mode</strong>.
+            Turn it on, restart and confirm when prompted.
+            <a
+              href="https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device"
+              >Apple’s instructions ↗</a
+            >
+          </p>
+        </details>
+        <details>
+          <summary>Untrusted Developer?</summary>
+          <p>
+            Go to
+            <strong>Settings → General → VPN &amp; Device Management</strong>.
+            Under Developer App, choose your own Apple Account and follow the
+            trust prompts. Only trust the identity you used to sign the app.
+          </p>
+        </details>
+        <h3>Import your first game</h3>
+        <p>
+          In Files, unzip your legally obtained game if needed. Tap
+          <strong>Choose game</strong>, <strong>Import from Files</strong> or
+          <strong>+</strong> and choose the .gb, .gbc or .gba file. Games are
+          separate from the app.
+        </p>
+        <p>
+          For the supported English version of Emerald, stay on unmetered Wi-Fi
+          while the graphics download. Then tap <strong>Play Enhanced</strong>.
+          Choosing Play Classic stops the download.
+        </p>
+      </div>
+      <figure class="device">
+        <a href="/library.jpg" target="_blank"
+          ><img
+            src="/library.jpg"
+            alt="The superdream library on first launch showing Choose game"
+        /></a>
+        <figcaption>Tap Choose game · iPhone simulator</figcaption>
+      </figure>
+    </section>
+    <footer id="help">
+      <h2>Keep your saves</h2>
+      <p>
+        Save in the game first. Hold the cartridge in the library and choose
+        <strong>Saves → Export .sav</strong>. Keep the original filename and
+        store the backup outside the app. Quick resume is separate.
+      </p>
+      <p>
+        For updates, keep superdream installed and use the same Apple Account
+        and bundle identifier. Stop if asked to delete the app.
+      </p>
+      <p class="ipa">
+        With a free account, refresh every seven days using Sideloadly’s
+        automatic refresh or repeat the signing steps. To update the app itself,
+        use the new IPA.
+      </p>
+      <h2>Still stuck?</h2>
+      <p>
+        <a href="https://discord.gg/e7F9uBZxe">Ask on Discord ↗</a> or
+        <a href="https://github.com/achimala/superdream/issues/new/choose"
+          >report a problem ↗</a
+        >. Include your iOS version, computer and the exact error. Leave out
+        account details, codes and game files.
+      </p>
+    </footer>
+  </main>
+  <script src="/sky.js"></script>
+  <script type="module" src="/install.js"></script>
+  <script type="module" src="/device.js"></script>
+</html>

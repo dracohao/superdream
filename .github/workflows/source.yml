@@ -13,10 +13,14 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -B tools/check_source.py
+      - run: node website/latest.test.mjs
   build:
     needs: source
-    runs-on: macos-26
+    # The console uses iOS 27.1 layout APIs, so macos-26 and Xcode 26 can't compile it.
+    runs-on: xcode-27
     timeout-minutes: 60
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
@@ -40,5 +44,14 @@ jobs:
           xcodebuild -project ios/superdream.xcodeproj -scheme "$scheme" -configuration Release \
             -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/DD" \
             COMPILER_INDEX_STORE_ENABLE=NO CODE_SIGNING_ALLOWED=NO build
+      - name: Run the tests
+        run: |
+          set -eu
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install --quiet 'brotli>=1.2' numpy
+          "$RUNNER_TEMP/venv/bin/python" -B -m unittest discover --verbose ios/Tests
+      - name: Check that the source is unchanged
+        run: |
+          set -eu
           python3 -B tools/check_source.py
           git diff --exit-code

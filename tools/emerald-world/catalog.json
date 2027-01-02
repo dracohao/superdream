@@ -1,0 +1,3334 @@
+{
+  "maps": {
+    "0.0": [
+      1
+    ],
+    "0.1": [
+      2
+    ],
+    "0.10": [
+      11
+    ],
+    "0.11": [
+      12
+    ],
+    "0.12": [
+      13
+    ],
+    "0.13": [
+      14
+    ],
+    "0.14": [
+      15
+    ],
+    "0.15": [
+      16
+    ],
+    "0.16": [
+      17
+    ],
+    "0.17": [
+      18
+    ],
+    "0.18": [
+      19
+    ],
+    "0.19": [
+      20
+    ],
+    "0.2": [
+      3
+    ],
+    "0.20": [
+      21
+    ],
+    "0.21": [
+      22
+    ],
+    "0.22": [
+      23
+    ],
+    "0.23": [
+      24
+    ],
+    "0.24": [
+      25
+    ],
+    "0.25": [
+      26
+    ],
+    "0.26": [
+      27
+    ],
+    "0.27": [
+      28
+    ],
+    "0.28": [
+      29
+    ],
+    "0.29": [
+      30
+    ],
+    "0.3": [
+      4
+    ],
+    "0.30": [
+      31
+    ],
+    "0.31": [
+      32
+    ],
+    "0.32": [
+      33
+    ],
+    "0.33": [
+      34
+    ],
+    "0.34": [
+      35
+    ],
+    "0.35": [
+      36
+    ],
+    "0.36": [
+      37
+    ],
+    "0.37": [
+      38
+    ],
+    "0.38": [
+      39
+    ],
+    "0.39": [
+      40
+    ],
+    "0.4": [
+      5
+    ],
+    "0.40": [
+      41
+    ],
+    "0.41": [
+      42
+    ],
+    "0.42": [
+      43
+    ],
+    "0.43": [
+      44
+    ],
+    "0.44": [
+      45
+    ],
+    "0.45": [
+      263
+    ],
+    "0.46": [
+      47
+    ],
+    "0.47": [
+      48
+    ],
+    "0.48": [
+      49
+    ],
+    "0.49": [
+      50
+    ],
+    "0.5": [
+      6
+    ],
+    "0.50": [
+      274
+    ],
+    "0.51": [
+      51
+    ],
+    "0.52": [
+      52
+    ],
+    "0.53": [
+      53
+    ],
+    "0.54": [
+      412
+    ],
+    "0.55": [
+      410
+    ],
+    "0.56": [
+      411
+    ],
+    "0.6": [
+      7
+    ],
+    "0.7": [
+      8
+    ],
+    "0.8": [
+      9
+    ],
+    "0.9": [
+      10
+    ],
+    "1.0": [
+      54
+    ],
+    "1.1": [
+      55
+    ],
+    "1.2": [
+      56
+    ],
+    "1.3": [
+      57
+    ],
+    "1.4": [
+      58
+    ],
+    "10.0": [
+      89
+    ],
+    "10.1": [
+      90
+    ],
+    "10.2": [
+      60
+    ],
+    "10.3": [
+      91
+    ],
+    "10.4": [
+      59
+    ],
+    "10.5": [
+      61
+    ],
+    "10.6": [
+      62
+    ],
+    "10.7": [
+      63
+    ],
+    "11.0": [
+      92
+    ],
+    "11.1": [
+      93
+    ],
+    "11.10": [
+      97
+    ],
+    "11.11": [
+      98
+    ],
+    "11.12": [
+      96
+    ],
+    "11.13": [
+      294
+    ],
+    "11.14": [
+      295
+    ],
+    "11.15": [
+      296
+    ],
+    "11.16": [
+      96
+    ],
+    "11.2": [
+      269
+    ],
+    "11.3": [
+      94
+    ],
+    "11.4": [
+      95
+    ],
+    "11.5": [
+      61
+    ],
+    "11.6": [
+      62
+    ],
+    "11.7": [
+      63
+    ],
+    "11.8": [
+      313
+    ],
+    "11.9": [
+      314
+    ],
+    "12.0": [
+      99
+    ],
+    "12.1": [
+      100
+    ],
+    "12.2": [
+      61
+    ],
+    "12.3": [
+      62
+    ],
+    "12.4": [
+      63
+    ],
+    "12.5": [
+      101
+    ],
+    "12.6": [
+      99
+    ],
+    "12.7": [
+      101
+    ],
+    "12.8": [
+      99
+    ],
+    "12.9": [
+      255
+    ],
+    "13.0": [
+      299
+    ],
+    "13.1": [
+      300
+    ],
+    "13.10": [
+      88
+    ],
+    "13.11": [
+      60
+    ],
+    "13.12": [
+      59
+    ],
+    "13.13": [
+      74
+    ],
+    "13.14": [
+      60
+    ],
+    "13.15": [
+      59
+    ],
+    "13.16": [
+      257
+    ],
+    "13.17": [
+      258
+    ],
+    "13.18": [
+      259
+    ],
+    "13.19": [
+      260
+    ],
+    "13.2": [
+      103
+    ],
+    "13.20": [
+      261
+    ],
+    "13.21": [
+      262
+    ],
+    "13.22": [
+      273
+    ],
+    "13.3": [
+      104
+    ],
+    "13.4": [
+      105
+    ],
+    "13.5": [
+      106
+    ],
+    "13.6": [
+      61
+    ],
+    "13.7": [
+      62
+    ],
+    "13.8": [
+      63
+    ],
+    "13.9": [
+      107
+    ],
+    "14.0": [
+      108
+    ],
+    "14.1": [
+      60
+    ],
+    "14.10": [
+      276
+    ],
+    "14.11": [
+      305
+    ],
+    "14.12": [
+      306
+    ],
+    "14.2": [
+      59
+    ],
+    "14.3": [
+      61
+    ],
+    "14.4": [
+      62
+    ],
+    "14.5": [
+      63
+    ],
+    "14.6": [
+      60
+    ],
+    "14.7": [
+      327
+    ],
+    "14.8": [
+      80
+    ],
+    "14.9": [
+      275
+    ],
+    "15.0": [
+      109
+    ],
+    "15.1": [
+      110
+    ],
+    "15.10": [
+      309
+    ],
+    "15.11": [
+      307
+    ],
+    "15.12": [
+      297
+    ],
+    "15.13": [
+      439
+    ],
+    "15.14": [
+      440
+    ],
+    "15.2": [
+      61
+    ],
+    "15.3": [
+      62
+    ],
+    "15.4": [
+      63
+    ],
+    "15.5": [
+      307
+    ],
+    "15.6": [
+      308
+    ],
+    "15.7": [
+      309
+    ],
+    "15.8": [
+      307
+    ],
+    "15.9": [
+      308
+    ],
+    "16.0": [
+      111
+    ],
+    "16.1": [
+      112
+    ],
+    "16.10": [
+      270
+    ],
+    "16.11": [
+      298
+    ],
+    "16.12": [
+      61
+    ],
+    "16.13": [
+      62
+    ],
+    "16.14": [
+      62
+    ],
+    "16.2": [
+      113
+    ],
+    "16.3": [
+      114
+    ],
+    "16.4": [
+      115
+    ],
+    "16.5": [
+      116
+    ],
+    "16.6": [
+      116
+    ],
+    "16.7": [
+      116
+    ],
+    "16.8": [
+      315
+    ],
+    "16.9": [
+      116
+    ],
+    "17.0": [
+      102
+    ],
+    "17.1": [
+      117
+    ],
+    "18.0": [
+      60
+    ],
+    "18.1": [
+      64
+    ],
+    "19.0": [
+      118
+    ],
+    "19.1": [
+      118
+    ],
+    "2.0": [
+      59
+    ],
+    "2.1": [
+      60
+    ],
+    "2.2": [
+      61
+    ],
+    "2.3": [
+      62
+    ],
+    "2.4": [
+      63
+    ],
+    "20.0": [
+      119
+    ],
+    "20.1": [
+      120
+    ],
+    "20.2": [
+      121
+    ],
+    "21.0": [
+      122
+    ],
+    "22.0": [
+      123
+    ],
+    "23.0": [
+      124
+    ],
+    "24.0": [
+      125
+    ],
+    "24.1": [
+      126
+    ],
+    "24.10": [
+      288
+    ],
+    "24.100": [
+      401
+    ],
+    "24.101": [
+      406
+    ],
+    "24.102": [
+      407
+    ],
+    "24.103": [
+      413
+    ],
+    "24.104": [
+      408
+    ],
+    "24.105": [
+      409
+    ],
+    "24.106": [
+      420
+    ],
+    "24.107": [
+      431
+    ],
+    "24.11": [
+      135
+    ],
+    "24.12": [
+      136
+    ],
+    "24.13": [
+      292
+    ],
+    "24.14": [
+      293
+    ],
+    "24.15": [
+      137
+    ],
+    "24.16": [
+      138
+    ],
+    "24.17": [
+      139
+    ],
+    "24.18": [
+      140
+    ],
+    "24.19": [
+      141
+    ],
+    "24.2": [
+      127
+    ],
+    "24.20": [
+      142
+    ],
+    "24.21": [
+      302
+    ],
+    "24.22": [
+      303
+    ],
+    "24.23": [
+      143
+    ],
+    "24.24": [
+      144
+    ],
+    "24.25": [
+      145
+    ],
+    "24.26": [
+      146
+    ],
+    "24.27": [
+      147
+    ],
+    "24.28": [
+      148
+    ],
+    "24.29": [
+      149
+    ],
+    "24.3": [
+      128
+    ],
+    "24.30": [
+      150
+    ],
+    "24.31": [
+      151
+    ],
+    "24.32": [
+      152
+    ],
+    "24.33": [
+      153
+    ],
+    "24.34": [
+      154
+    ],
+    "24.35": [
+      155
+    ],
+    "24.36": [
+      156
+    ],
+    "24.37": [
+      157
+    ],
+    "24.38": [
+      158
+    ],
+    "24.39": [
+      159
+    ],
+    "24.4": [
+      129
+    ],
+    "24.40": [
+      160
+    ],
+    "24.41": [
+      161
+    ],
+    "24.42": [
+      162
+    ],
+    "24.43": [
+      163
+    ],
+    "24.44": [
+      285
+    ],
+    "24.45": [
+      286
+    ],
+    "24.46": [
+      164
+    ],
+    "24.47": [
+      165
+    ],
+    "24.48": [
+      166
+    ],
+    "24.49": [
+      167
+    ],
+    "24.5": [
+      130
+    ],
+    "24.50": [
+      168
+    ],
+    "24.51": [
+      169
+    ],
+    "24.52": [
+      184
+    ],
+    "24.53": [
+      185
+    ],
+    "24.54": [
+      186
+    ],
+    "24.55": [
+      187
+    ],
+    "24.56": [
+      188
+    ],
+    "24.57": [
+      189
+    ],
+    "24.58": [
+      190
+    ],
+    "24.59": [
+      191
+    ],
+    "24.6": [
+      131
+    ],
+    "24.60": [
+      192
+    ],
+    "24.61": [
+      193
+    ],
+    "24.62": [
+      194
+    ],
+    "24.63": [
+      195
+    ],
+    "24.64": [
+      196
+    ],
+    "24.65": [
+      289
+    ],
+    "24.66": [
+      310
+    ],
+    "24.67": [
+      280
+    ],
+    "24.68": [
+      281
+    ],
+    "24.69": [
+      282
+    ],
+    "24.7": [
+      132
+    ],
+    "24.70": [
+      283
+    ],
+    "24.71": [
+      284
+    ],
+    "24.72": [
+      304
+    ],
+    "24.73": [
+      311
+    ],
+    "24.74": [
+      316
+    ],
+    "24.75": [
+      317
+    ],
+    "24.76": [
+      318
+    ],
+    "24.77": [
+      320
+    ],
+    "24.78": [
+      321
+    ],
+    "24.79": [
+      322
+    ],
+    "24.8": [
+      133
+    ],
+    "24.80": [
+      323
+    ],
+    "24.81": [
+      324
+    ],
+    "24.82": [
+      325
+    ],
+    "24.83": [
+      328
+    ],
+    "24.84": [
+      330
+    ],
+    "24.85": [
+      331
+    ],
+    "24.86": [
+      336
+    ],
+    "24.87": [
+      337
+    ],
+    "24.88": [
+      338
+    ],
+    "24.89": [
+      339
+    ],
+    "24.9": [
+      134
+    ],
+    "24.90": [
+      340
+    ],
+    "24.91": [
+      341
+    ],
+    "24.92": [
+      379
+    ],
+    "24.93": [
+      380
+    ],
+    "24.94": [
+      381
+    ],
+    "24.95": [
+      382
+    ],
+    "24.96": [
+      383
+    ],
+    "24.97": [
+      388
+    ],
+    "24.98": [
+      389
+    ],
+    "24.99": [
+      400
+    ],
+    "25.0": [
+      197
+    ],
+    "25.1": [
+      198
+    ],
+    "25.10": [
+      207
+    ],
+    "25.11": [
+      208
+    ],
+    "25.12": [
+      209
+    ],
+    "25.13": [
+      210
+    ],
+    "25.14": [
+      211
+    ],
+    "25.15": [
+      212
+    ],
+    "25.16": [
+      213
+    ],
+    "25.17": [
+      214
+    ],
+    "25.18": [
+      215
+    ],
+    "25.19": [
+      216
+    ],
+    "25.2": [
+      199
+    ],
+    "25.20": [
+      217
+    ],
+    "25.21": [
+      218
+    ],
+    "25.22": [
+      219
+    ],
+    "25.23": [
+      220
+    ],
+    "25.24": [
+      221
+    ],
+    "25.25": [
+      222
+    ],
+    "25.26": [
+      223
+    ],
+    "25.27": [
+      224
+    ],
+    "25.28": [
+      225
+    ],
+    "25.29": [
+      226
+    ],
+    "25.3": [
+      200
+    ],
+    "25.30": [
+      227
+    ],
+    "25.31": [
+      228
+    ],
+    "25.32": [
+      229
+    ],
+    "25.33": [
+      230
+    ],
+    "25.34": [
+      231
+    ],
+    "25.35": [
+      232
+    ],
+    "25.36": [
+      233
+    ],
+    "25.37": [
+      234
+    ],
+    "25.38": [
+      235
+    ],
+    "25.39": [
+      236
+    ],
+    "25.4": [
+      201
+    ],
+    "25.40": [
+      237
+    ],
+    "25.41": [
+      277
+    ],
+    "25.42": [
+      278
+    ],
+    "25.43": [
+      279
+    ],
+    "25.44": [
+      362
+    ],
+    "25.45": [
+      363
+    ],
+    "25.46": [
+      364
+    ],
+    "25.47": [
+      365
+    ],
+    "25.48": [
+      366
+    ],
+    "25.49": [
+      367
+    ],
+    "25.5": [
+      202
+    ],
+    "25.50": [
+      368
+    ],
+    "25.51": [
+      369
+    ],
+    "25.52": [
+      370
+    ],
+    "25.53": [
+      371
+    ],
+    "25.54": [
+      372
+    ],
+    "25.55": [
+      373
+    ],
+    "25.56": [
+      374
+    ],
+    "25.57": [
+      375
+    ],
+    "25.58": [
+      376
+    ],
+    "25.59": [
+      377
+    ],
+    "25.6": [
+      203
+    ],
+    "25.60": [
+      393
+    ],
+    "25.7": [
+      204
+    ],
+    "25.8": [
+      205
+    ],
+    "25.9": [
+      206
+    ],
+    "26.0": [
+      238
+    ],
+    "26.1": [
+      239
+    ],
+    "26.10": [
+      291
+    ],
+    "26.11": [
+      329
+    ],
+    "26.12": [
+      394
+    ],
+    "26.13": [
+      395
+    ],
+    "26.14": [
+      345
+    ],
+    "26.15": [
+      390
+    ],
+    "26.16": [
+      391
+    ],
+    "26.17": [
+      268
+    ],
+    "26.18": [
+      332
+    ],
+    "26.19": [
+      333
+    ],
+    "26.2": [
+      240
+    ],
+    "26.20": [
+      334
+    ],
+    "26.21": [
+      335
+    ],
+    "26.22": [
+      342
+    ],
+    "26.23": [
+      343
+    ],
+    "26.24": [
+      344
+    ],
+    "26.25": [
+      360
+    ],
+    "26.26": [
+      361
+    ],
+    "26.27": [
+      378
+    ],
+    "26.28": [
+      354
+    ],
+    "26.29": [
+      355
+    ],
+    "26.3": [
+      241
+    ],
+    "26.30": [
+      356
+    ],
+    "26.31": [
+      346
+    ],
+    "26.32": [
+      347
+    ],
+    "26.33": [
+      348
+    ],
+    "26.34": [
+      349
+    ],
+    "26.35": [
+      350
+    ],
+    "26.36": [
+      351
+    ],
+    "26.37": [
+      352
+    ],
+    "26.38": [
+      353
+    ],
+    "26.39": [
+      358
+    ],
+    "26.4": [
+      265
+    ],
+    "26.40": [
+      396
+    ],
+    "26.41": [
+      429
+    ],
+    "26.42": [
+      398
+    ],
+    "26.43": [
+      397
+    ],
+    "26.44": [
+      429
+    ],
+    "26.45": [
+      429
+    ],
+    "26.46": [
+      430
+    ],
+    "26.47": [
+      397
+    ],
+    "26.48": [
+      429
+    ],
+    "26.49": [
+      429
+    ],
+    "26.5": [
+      264
+    ],
+    "26.50": [
+      399
+    ],
+    "26.51": [
+      429
+    ],
+    "26.52": [
+      429
+    ],
+    "26.53": [
+      61
+    ],
+    "26.54": [
+      62
+    ],
+    "26.55": [
+      63
+    ],
+    "26.56": [
+      402
+    ],
+    "26.57": [
+      403
+    ],
+    "26.58": [
+      404
+    ],
+    "26.59": [
+      405
+    ],
+    "26.6": [
+      266
+    ],
+    "26.60": [
+      414
+    ],
+    "26.61": [
+      415
+    ],
+    "26.62": [
+      416
+    ],
+    "26.63": [
+      417
+    ],
+    "26.64": [
+      418
+    ],
+    "26.65": [
+      419
+    ],
+    "26.66": [
+      421
+    ],
+    "26.67": [
+      405
+    ],
+    "26.68": [
+      422
+    ],
+    "26.69": [
+      427
+    ],
+    "26.7": [
+      267
+    ],
+    "26.70": [
+      428
+    ],
+    "26.71": [
+      425
+    ],
+    "26.72": [
+      426
+    ],
+    "26.73": [
+      425
+    ],
+    "26.74": [
+      426
+    ],
+    "26.75": [
+      423
+    ],
+    "26.76": [
+      425
+    ],
+    "26.77": [
+      426
+    ],
+    "26.78": [
+      425
+    ],
+    "26.79": [
+      426
+    ],
+    "26.8": [
+      268
+    ],
+    "26.80": [
+      425
+    ],
+    "26.81": [
+      426
+    ],
+    "26.82": [
+      425
+    ],
+    "26.83": [
+      426
+    ],
+    "26.84": [
+      425
+    ],
+    "26.85": [
+      426
+    ],
+    "26.86": [
+      425
+    ],
+    "26.87": [
+      424
+    ],
+    "26.88": [
+      266
+    ],
+    "26.9": [
+      290
+    ],
+    "27.0": [
+      287
+    ],
+    "27.1": [
+      117
+    ],
+    "28.0": [
+      243
+    ],
+    "29.0": [
+      244
+    ],
+    "29.1": [
+      245
+    ],
+    "29.10": [
+      254
+    ],
+    "29.11": [
+      256
+    ],
+    "29.12": [
+      256
+    ],
+    "29.2": [
+      246
+    ],
+    "29.3": [
+      247
+    ],
+    "29.4": [
+      248
+    ],
+    "29.5": [
+      249
+    ],
+    "29.6": [
+      250
+    ],
+    "29.7": [
+      251
+    ],
+    "29.8": [
+      252
+    ],
+    "29.9": [
+      253
+    ],
+    "3.0": [
+      64
+    ],
+    "3.1": [
+      61
+    ],
+    "3.2": [
+      62
+    ],
+    "3.3": [
+      65
+    ],
+    "3.4": [
+      66
+    ],
+    "3.5": [
+      67
+    ],
+    "30.0": [
+      67
+    ],
+    "31.0": [
+      60
+    ],
+    "32.0": [
+      271
+    ],
+    "32.1": [
+      272
+    ],
+    "32.2": [
+      59
+    ],
+    "33.0": [
+      301
+    ],
+    "4.0": [
+      68
+    ],
+    "4.1": [
+      69
+    ],
+    "4.2": [
+      70
+    ],
+    "4.3": [
+      64
+    ],
+    "4.4": [
+      63
+    ],
+    "4.5": [
+      71
+    ],
+    "4.6": [
+      62
+    ],
+    "5.0": [
+      63
+    ],
+    "5.1": [
+      384
+    ],
+    "5.2": [
+      385
+    ],
+    "5.3": [
+      386
+    ],
+    "5.4": [
+      61
+    ],
+    "5.5": [
+      62
+    ],
+    "5.6": [
+      59
+    ],
+    "5.7": [
+      60
+    ],
+    "6.0": [
+      384
+    ],
+    "6.1": [
+      385
+    ],
+    "6.2": [
+      387
+    ],
+    "6.3": [
+      63
+    ],
+    "6.4": [
+      61
+    ],
+    "6.5": [
+      62
+    ],
+    "6.6": [
+      76
+    ],
+    "6.7": [
+      60
+    ],
+    "6.8": [
+      59
+    ],
+    "7.0": [
+      61
+    ],
+    "7.1": [
+      62
+    ],
+    "7.2": [
+      77
+    ],
+    "7.3": [
+      78
+    ],
+    "7.4": [
+      77
+    ],
+    "7.5": [
+      78
+    ],
+    "7.6": [
+      77
+    ],
+    "8.0": [
+      60
+    ],
+    "8.1": [
+      79
+    ],
+    "8.2": [
+      59
+    ],
+    "8.3": [
+      80
+    ],
+    "8.4": [
+      61
+    ],
+    "8.5": [
+      62
+    ],
+    "8.6": [
+      63
+    ],
+    "9.0": [
+      81
+    ],
+    "9.1": [
+      82
+    ],
+    "9.10": [
+      60
+    ],
+    "9.11": [
+      61
+    ],
+    "9.12": [
+      62
+    ],
+    "9.13": [
+      63
+    ],
+    "9.2": [
+      384
+    ],
+    "9.3": [
+      385
+    ],
+    "9.4": [
+      386
+    ],
+    "9.5": [
+      80
+    ],
+    "9.6": [
+      85
+    ],
+    "9.7": [
+      86
+    ],
+    "9.8": [
+      87
+    ],
+    "9.9": [
+      88
+    ]
+  },
+  "layoutSets": [
+    [
+      "General",
+      "Petalburg"
+    ],
+    [
+      "General",
+      "Slateport"
+    ],
+    [
+      "General",
+      "Mauville"
+    ],
+    [
+      "General",
+      "Rustboro"
+    ],
+    [
+      "General",
+      "Fortree"
+    ],
+    [
+      "General",
+      "Lilycove"
+    ],
+    [
+      "General",
+      "Mossdeep"
+    ],
+    [
+      "General",
+      "Sootopolis"
+    ],
+    [
+      "General",
+      "EverGrande"
+    ],
+    [
+      "General",
+      "Petalburg"
+    ],
+    [
+      "General",
+      "Petalburg"
+    ],
+    [
+      "General",
+      "Dewford"
+    ],
+    [
+      "General",
+      "Lavaridge"
+    ],
+    [
+      "General",
+      "Fallarbor"
+    ],
+    [
+      "General",
+      "Mauville"
+    ],
+    [
+      "General",
+      "Pacifidlog"
+    ],
+    [
+      "General",
+      "Petalburg"
+    ],
+    [
+      "General",
+      "Petalburg"
+    ],
+    [
+      "General",
+      "Petalburg"
+    ],
+    [
+      "General",
+      "Rustboro"
+    ],
+    [
+      "General",
+      "Dewford"
+    ],
+    [
+      "General",
+      "Dewford"
+    ],
+    [
+      "General",
+      "Dewford"
+    ],
+    [
+      "General",
+      "Slateport"
+    ],
+    [
+      "General",
+      "Slateport"
+    ],
+    [
+      "General",
+      "Mauville"
+    ],
+    [
+      "General",
+      "Mauville"
+    ],
+    [
+      "General",
+      "Lavaridge"
+    ],
+    [
+      "General",
+      "Fallarbor"
+    ],
+    [
+      "General",
+      "Fallarbor"
+    ],
+    [
+      "General",
+      "Fallarbor"
+    ],
+    [
+      "General",
+      "Rustboro"
+    ],
+    [
+      "General",
+      "Mauville"
+    ],
+    [
+      "General",
+      "Mauville"
+    ],
+    [
+      "General",
+      "Fortree"
+    ],
+    [
+      "General",
+      "Fortree"
+    ],
+    [
+      "General",
+      "Lilycove"
+    ],
+    [
+      "General",
+      "Lilycove"
+    ],
+    [
+      "General",
+      "Lilycove"
+    ],
+    [
+      "General",
+      "Mossdeep"
+    ],
+    [
+      "General",
+      "Mossdeep"
+    ],
+    [
+      "General",
+      "Mossdeep"
+    ],
+    [
+      "General",
+      "Mossdeep"
+    ],
+    [
+      "General",
+      "Mossdeep"
+    ],
+    [
+      "General",
+      "Mossdeep"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Pacifidlog"
+    ],
+    [
+      "General",
+      "Pacifidlog"
+    ],
+    [
+      "General",
+      "Pacifidlog"
+    ],
+    [
+      "General",
+      "Pacifidlog"
+    ],
+    [
+      "General",
+      "Underwater"
+    ],
+    [
+      "General",
+      "Underwater"
+    ],
+    [
+      "General",
+      "Underwater"
+    ],
+    [
+      "Building",
+      "BrendansMaysHouse"
+    ],
+    [
+      "Building",
+      "BrendansMaysHouse"
+    ],
+    [
+      "Building",
+      "BrendansMaysHouse"
+    ],
+    [
+      "Building",
+      "BrendansMaysHouse"
+    ],
+    [
+      "Building",
+      "Lab"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "PokemonCenter"
+    ],
+    [
+      "Building",
+      "PokemonCenter"
+    ],
+    [
+      "Building",
+      "Shop"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "DewfordGym"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "Shop"
+    ],
+    [
+      "Building",
+      "LavaridgeGym"
+    ],
+    [
+      "Building",
+      "LavaridgeGym"
+    ],
+    [
+      "Building",
+      "PokemonCenter"
+    ],
+    [
+      "Building",
+      "Contest"
+    ],
+    [
+      "Building",
+      "Contest"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "Contest"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "PetalburgGym"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "Building",
+      "Contest"
+    ],
+    [
+      "Building",
+      "Contest"
+    ],
+    [
+      "Building",
+      "PokemonFanClub"
+    ],
+    [
+      "Building",
+      "OceanicMuseum"
+    ],
+    [
+      "Building",
+      "OceanicMuseum"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "Building",
+      "MauvilleGym"
+    ],
+    [
+      "General",
+      "BikeShop"
+    ],
+    [
+      "Building",
+      "MauvilleGameCorner"
+    ],
+    [
+      "Building",
+      "Facility"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "Building",
+      "RustboroGym"
+    ],
+    [
+      "Building",
+      "PokemonSchool"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "FortreeGym"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "LilycoveMuseum"
+    ],
+    [
+      "Building",
+      "LilycoveMuseum"
+    ],
+    [
+      "Building",
+      "Contest"
+    ],
+    [
+      "Building",
+      "Contest"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "MossdeepGym"
+    ],
+    [
+      "Building",
+      "SootopolisGym"
+    ],
+    [
+      "Building",
+      "SootopolisGym"
+    ],
+    [
+      "Building",
+      "EliteFour"
+    ],
+    [
+      "Building",
+      "EliteFour"
+    ],
+    [
+      "Building",
+      "EliteFour"
+    ],
+    [
+      "Building",
+      "EliteFour"
+    ],
+    [
+      "Building",
+      "EliteFour"
+    ],
+    [
+      "Building",
+      "EliteFour"
+    ],
+    [
+      "Building",
+      "PrettyPetalFlowerShop"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "General",
+      "Fallarbor"
+    ],
+    [
+      "Building",
+      "Lab"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "PokemonDayCare"
+    ],
+    [
+      "Building",
+      "Shop"
+    ],
+    [
+      "General",
+      "MeteorFalls"
+    ],
+    [
+      "General",
+      "MeteorFalls"
+    ],
+    [
+      "General",
+      "MeteorFalls"
+    ],
+    [
+      "General",
+      "MeteorFalls"
+    ],
+    [
+      "General",
+      "RusturfTunnel"
+    ],
+    [
+      "General",
+      "Underwater"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Rustboro"
+    ],
+    [
+      "General",
+      "Lavaridge"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "General",
+      "Underwater"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Pacifidlog"
+    ],
+    [
+      "General",
+      "Pacifidlog"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "General",
+      "BikeShop"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "General",
+      "InsideShip"
+    ],
+    [
+      "General",
+      "InsideShip"
+    ],
+    [
+      "General",
+      "InsideShip"
+    ],
+    [
+      "General",
+      "InsideShip"
+    ],
+    [
+      "General",
+      "InsideShip"
+    ],
+    [
+      "General",
+      "InsideShip"
+    ],
+    [
+      "General",
+      "InsideShip"
+    ],
+    [
+      "General",
+      "InsideShip"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "General",
+      "InsideShip"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseRedCave"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseBrownCave"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseBlueCave"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseYellowCave"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseTree"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseShrub"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseRedCave"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseBrownCave"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseBlueCave"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseYellowCave"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseTree"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseShrub"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseRedCave"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseBrownCave"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseBlueCave"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseYellowCave"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseTree"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseShrub"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseRedCave"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseBrownCave"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseBlueCave"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseYellowCave"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseTree"
+    ],
+    [
+      "SecretBase",
+      "SecretBaseShrub"
+    ],
+    [
+      "Building",
+      "CableClub"
+    ],
+    [
+      "Building",
+      "CableClub"
+    ],
+    [
+      "Building",
+      "CableClub"
+    ],
+    [
+      "Building",
+      "CableClub"
+    ],
+    [
+      "General",
+      "Contest"
+    ],
+    [
+      "Building",
+      "Contest"
+    ],
+    [
+      "Building",
+      "Contest"
+    ],
+    [
+      "Building",
+      "Contest"
+    ],
+    [
+      "Building",
+      "Contest"
+    ],
+    [
+      "Building",
+      "Contest"
+    ],
+    [
+      "Building",
+      "Contest"
+    ],
+    [
+      "General",
+      "Contest"
+    ],
+    [
+      "General",
+      "Contest"
+    ],
+    [
+      "General",
+      "Contest"
+    ],
+    [
+      "General",
+      "Contest"
+    ],
+    [
+      "General",
+      "Contest"
+    ],
+    [
+      "General",
+      "InsideOfTruck"
+    ],
+    [
+      "General",
+      "Lilycove"
+    ],
+    [
+      "General",
+      "Lilycove"
+    ],
+    [
+      "General",
+      "Lilycove"
+    ],
+    [
+      "General",
+      "Lilycove"
+    ],
+    [
+      "General",
+      "0"
+    ],
+    [
+      "Building",
+      "SeashoreHouse"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "TrickHousePuzzle"
+    ],
+    [
+      "Building",
+      "TrickHousePuzzle"
+    ],
+    [
+      "Building",
+      "TrickHousePuzzle"
+    ],
+    [
+      "Building",
+      "TrickHousePuzzle"
+    ],
+    [
+      "Building",
+      "TrickHousePuzzle"
+    ],
+    [
+      "Building",
+      "TrickHousePuzzle"
+    ],
+    [
+      "Building",
+      "TrickHousePuzzle"
+    ],
+    [
+      "Building",
+      "TrickHousePuzzle"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "Shop"
+    ],
+    [
+      "Building",
+      "Shop"
+    ],
+    [
+      "Building",
+      "Shop"
+    ],
+    [
+      "Building",
+      "Shop"
+    ],
+    [
+      "Building",
+      "Shop"
+    ],
+    [
+      "Building",
+      "Shop"
+    ],
+    [
+      "Building",
+      "Shop"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "Building",
+      "BattleFrontier"
+    ],
+    [
+      "General",
+      "BattleFrontierOutsideWest"
+    ],
+    [
+      "Building",
+      "BattleFrontier"
+    ],
+    [
+      "Building",
+      "BattleFrontier"
+    ],
+    [
+      "Building",
+      "BattleFrontier"
+    ],
+    [
+      "Building",
+      "Facility"
+    ],
+    [
+      "Building",
+      "PokemonCenter"
+    ],
+    [
+      "Building",
+      "Lab"
+    ],
+    [
+      "Building",
+      "Lab"
+    ],
+    [
+      "Building",
+      "BattleFrontier"
+    ],
+    [
+      "General",
+      "Underwater"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "General",
+      "InsideShip"
+    ],
+    [
+      "General",
+      "InsideShip"
+    ],
+    [
+      "General",
+      "InsideShip"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Underwater"
+    ],
+    [
+      "General",
+      "Underwater"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Rustboro"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "InsideShip"
+    ],
+    [
+      "General",
+      "Rustboro"
+    ],
+    [
+      "General",
+      "Rustboro"
+    ],
+    [
+      "General",
+      "Lavaridge"
+    ],
+    [
+      "General",
+      "Lavaridge"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "CableClub"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "Building",
+      "MossdeepGameCorner"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "General",
+      "InsideShip"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "Building",
+      "EliteFour"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "General",
+      "Facility"
+    ],
+    [
+      "General",
+      "Pacifidlog"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Pacifidlog"
+    ],
+    [
+      "General",
+      "Pacifidlog"
+    ],
+    [
+      "General",
+      "Pacifidlog"
+    ],
+    [
+      "General",
+      "Pacifidlog"
+    ],
+    [
+      "General",
+      "Pacifidlog"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "Building",
+      "GenericBuilding"
+    ],
+    [
+      "General",
+      "Pacifidlog"
+    ],
+    [
+      "General",
+      "Pacifidlog"
+    ],
+    [
+      "Building",
+      "BattleDome"
+    ],
+    [
+      "Building",
+      "BattleDome"
+    ],
+    [
+      "Building",
+      "BattleDome"
+    ],
+    [
+      "Building",
+      "BattleDome"
+    ],
+    [
+      "General",
+      "Lavaridge"
+    ],
+    [
+      "General",
+      "Lavaridge"
+    ],
+    [
+      "General",
+      "Lavaridge"
+    ],
+    [
+      "General",
+      "Lavaridge"
+    ],
+    [
+      "General",
+      "Lavaridge"
+    ],
+    [
+      "General",
+      "Lavaridge"
+    ],
+    [
+      "Building",
+      "BattlePalace"
+    ],
+    [
+      "General",
+      "BattlePalace"
+    ],
+    [
+      "General",
+      "BattlePalace"
+    ],
+    [
+      "General",
+      "BattleFrontierOutsideEast"
+    ],
+    [
+      "Building",
+      "BattleFactory"
+    ],
+    [
+      "Building",
+      "BattleFactory"
+    ],
+    [
+      "Building",
+      "BattleFactory"
+    ],
+    [
+      "Building",
+      "BattlePike"
+    ],
+    [
+      "Building",
+      "BattlePike"
+    ],
+    [
+      "Building",
+      "BattlePike"
+    ],
+    [
+      "Building",
+      "BattlePike"
+    ],
+    [
+      "Building",
+      "BattlePike"
+    ],
+    [
+      "Building",
+      "BattleArena"
+    ],
+    [
+      "Building",
+      "BattleArena"
+    ],
+    [
+      "Building",
+      "BattleArena"
+    ],
+    [
+      "General",
+      "Sootopolis"
+    ],
+    [
+      "Building",
+      "BattlePike"
+    ],
+    [
+      "Building",
+      "BattlePike"
+    ],
+    [
+      "Building",
+      "BattlePyramid"
+    ],
+    [
+      "Building",
+      "BattlePyramid"
+    ],
+    [
+      "Building",
+      "BattlePyramid"
+    ],
+    [
+      "Building",
+      "BattlePyramid"
+    ],
+    [
+      "Building",
+      "BattlePyramid"
+    ],
+    [
+      "Building",
+      "BattlePyramid"
+    ],
+    [
+      "Building",
+      "BattlePyramid"
+    ],
+    [
+      "Building",
+      "BattlePyramid"
+    ],
+    [
+      "Building",
+      "BattlePyramid"
+    ],
+    [
+      "Building",
+      "BattlePyramid"
+    ],
+    [
+      "Building",
+      "BattlePyramid"
+    ],
+    [
+      "Building",
+      "BattlePyramid"
+    ],
+    [
+      "Building",
+      "BattlePyramid"
+    ],
+    [
+      "Building",
+      "BattlePyramid"
+    ],
+    [
+      "Building",
+      "BattlePyramid"
+    ],
+    [
+      "Building",
+      "BattlePyramid"
+    ],
+    [
+      "Building",
+      "BattlePyramid"
+    ],
+    [
+      "Building",
+      "BattlePyramid"
+    ],
+    [
+      "Building",
+      "BattlePyramid"
+    ],
+    [
+      "General",
+      "Lavaridge"
+    ],
+    [
+      "General",
+      "Lavaridge"
+    ],
+    [
+      "General",
+      "MirageTower"
+    ],
+    [
+      "General",
+      "MirageTower"
+    ],
+    [
+      "General",
+      "MirageTower"
+    ],
+    [
+      "Building",
+      "BattleTent"
+    ],
+    [
+      "Building",
+      "BattleTent"
+    ],
+    [
+      "Building",
+      "BattleTent"
+    ],
+    [
+      "General",
+      "BattleTent"
+    ],
+    [
+      "General",
+      "MirageTower"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "Building",
+      "BattleFrontier"
+    ],
+    [
+      "Building",
+      "BattleFrontier"
+    ],
+    [
+      "General",
+      "Mauville"
+    ],
+    [
+      "Building",
+      "UnionRoom"
+    ],
+    [
+      "General",
+      "Lilycove"
+    ],
+    [
+      "General",
+      "Lilycove"
+    ],
+    [
+      "Building",
+      "BattleFrontierRankingHall"
+    ],
+    [
+      "Building",
+      "BattleFrontier"
+    ],
+    [
+      "Building",
+      "BattleFrontier"
+    ],
+    [
+      "General",
+      "BattleFrontier"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Rustboro"
+    ],
+    [
+      "General",
+      "Fortree"
+    ],
+    [
+      "General",
+      "Dewford"
+    ],
+    [
+      "General",
+      "IslandHarbor"
+    ],
+    [
+      "General",
+      "Underwater"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Underwater"
+    ],
+    [
+      "General",
+      "Underwater"
+    ],
+    [
+      "General",
+      "Underwater"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "Building",
+      "TrainerHill"
+    ],
+    [
+      "Building",
+      "TrainerHill"
+    ],
+    [
+      "Building",
+      "TrainerHill"
+    ],
+    [
+      "Building",
+      "TrainerHill"
+    ],
+    [
+      "Building",
+      "TrainerHill"
+    ],
+    [
+      "Building",
+      "TrainerHill"
+    ],
+    [
+      "General",
+      "Cave"
+    ],
+    [
+      "General",
+      "Dewford"
+    ],
+    [
+      "General",
+      "NavelRock"
+    ],
+    [
+      "General",
+      "NavelRock"
+    ],
+    [
+      "General",
+      "NavelRock"
+    ],
+    [
+      "General",
+      "NavelRock"
+    ],
+    [
+      "General",
+      "NavelRock"
+    ],
+    [
+      "General",
+      "NavelRock"
+    ],
+    [
+      "General",
+      "NavelRock"
+    ],
+    [
+      "Building",
+      "BattleFrontier"
+    ],
+    [
+      "Building",
+      "BattleFrontier"
+    ],
+    [
+      "General",
+      "MeteorFalls"
+    ],
+    [
+      "Building",
+      "Lab"
+    ],
+    [
+      "General",
+      "Pacifidlog"
+    ],
+    [
+      "General",
+      "Pacifidlog"
+    ],
+    [
+      "General",
+      "Pacifidlog"
+    ],
+    [
+      "General",
+      "Pacifidlog"
+    ],
+    [
+      "General",
+      "Pacifidlog"
+    ],
+    [
+      "General",
+      "Pacifidlog"
+    ],
+    [
+      "Building",
+      "MysteryEventsHouse"
+    ],
+    [
+      "Building",
+      "MysteryEventsHouse"
+    ],
+    [
+      "Building",
+      "MysteryEventsHouse"
+    ]
+  ],
+  "live": [
+    "26.3",
+    "26.2",
+    "26.1",
+    "26.0",
+    "26.12",
+    "26.13",
+    "30.0",
+    "20.0"
+  ]
+}

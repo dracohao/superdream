@@ -117,7 +117,7 @@ struct AppRelease: Codable, Equatable, Sendable {
 }
 
 @MainActor final class AppUpdates: ObservableObject {
-  enum Channel: String { case source, development, independent }
+  enum Channel: String { case source, ipa, development, independent }
   enum Status { case idle, checking, checked, unavailable }
 
   static let shared: AppUpdates = {
@@ -146,7 +146,7 @@ struct AppRelease: Codable, Equatable, Sendable {
   @Published private(set) var release: AppRelease?
   @Published private(set) var badge = false
 
-  // Only official source and development builds have a distribution route.
+  // Only official builds have a distribution route.
   // Unknown channels stay offline until they have a verified listing.
   var canCheck: Bool { channel != .independent && installed != nil }
 
@@ -160,7 +160,7 @@ struct AppRelease: Codable, Equatable, Sendable {
     self.system = system
     self.defaults = defaults
     preference = "appUpdates.automatic." + channel.rawValue
-    automatic = defaults.object(forKey: preference) as? Bool ?? (channel == .source)
+    automatic = defaults.object(forKey: preference) as? Bool ?? (channel == .source || channel == .ipa)
     if automatic, canCheck, let installed, let data = defaults.data(forKey: Self.cached),
       let saved = try? JSONDecoder().decode(AppRelease.self, from: data),
       saved.compatible(installed: installed, system: system)
